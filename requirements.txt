@@ -1,0 +1,5 @@
+# Optional dependencies for the local PDF library helper.
+# Environment probing and benchmark comparison use only the Python standard library.
+pypdf>=5,<7
+pypdfium2>=4,<6
+Pillow>=10,<13

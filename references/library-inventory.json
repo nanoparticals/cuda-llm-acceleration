@@ -1,0 +1,4092 @@
+{
+  "root": "books",
+  "page_numbering": "1-based PDF page; not printed page",
+  "books": [
+    {
+      "filename": "CUDA并行程序设计 GPU编程指南(CUDA Programming A Developer's Guide to Parallel Computing with GPUs) 中文版.pdf",
+      "bytes": 23052956,
+      "pages": 66,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 17,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 34,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 50,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 66,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        }
+      ],
+      "outline": [
+        {
+          "title": "CUDA并行程序设计  GPU编程指南 [ShaneCook著；苏统华译；李东译；李松泽译；魏通译][机械工业出版社][2014.01][522页][13453675].pdf",
+          "pdf_page": 1,
+          "depth": 0
+        },
+        {
+          "title": "第1章  超级计算简史",
+          "pdf_page": 17,
+          "depth": 1
+        },
+        {
+          "title": "1.1  简介",
+          "pdf_page": 17,
+          "depth": 2
+        },
+        {
+          "title": "1.2  冯·诺依曼计算机架构",
+          "pdf_page": 18,
+          "depth": 2
+        },
+        {
+          "title": "1.3  克雷",
+          "pdf_page": 20,
+          "depth": 2
+        },
+        {
+          "title": "1.4  连接机",
+          "pdf_page": 21,
+          "depth": 2
+        },
+        {
+          "title": "1.5  Cell处理器",
+          "pdf_page": 22,
+          "depth": 2
+        },
+        {
+          "title": "1.6  多点计算",
+          "pdf_page": 24,
+          "depth": 2
+        },
+        {
+          "title": "1.7  早期的GPGPU编程",
+          "pdf_page": 26,
+          "depth": 2
+        },
+        {
+          "title": "1.8  单核解决方案的消亡",
+          "pdf_page": 27,
+          "depth": 2
+        },
+        {
+          "title": "1.9  英伟达和CUDA",
+          "pdf_page": 28,
+          "depth": 2
+        },
+        {
+          "title": "1.10  GPU硬件",
+          "pdf_page": 29,
+          "depth": 2
+        },
+        {
+          "title": "1.11  CUDA的替代选择",
+          "pdf_page": 31,
+          "depth": 2
+        },
+        {
+          "title": "1.11.1  OpenCL",
+          "pdf_page": 31,
+          "depth": 3
+        },
+        {
+          "title": "1.11.2  DirectCompute",
+          "pdf_page": 32,
+          "depth": 3
+        },
+        {
+          "title": "1.11.3  CPU的替代选择",
+          "pdf_page": 32,
+          "depth": 3
+        },
+        {
+          "title": "1.11.4  编译指令和库",
+          "pdf_page": 33,
+          "depth": 3
+        },
+        {
+          "title": "1.12  本章小结",
+          "pdf_page": 34,
+          "depth": 2
+        },
+        {
+          "title": "第2章  使用GPU理解并行计算",
+          "pdf_page": 35,
+          "depth": 1
+        },
+        {
+          "title": "2.1  简介",
+          "pdf_page": 35,
+          "depth": 2
+        },
+        {
+          "title": "2.2  传统的串行代码",
+          "pdf_page": 35,
+          "depth": 2
+        },
+        {
+          "title": "2.3  串行／并行问题",
+          "pdf_page": 37,
+          "depth": 2
+        },
+        {
+          "title": "2.4  并发性",
+          "pdf_page": 38,
+          "depth": 2
+        },
+        {
+          "title": "2.5  并行处理的类型",
+          "pdf_page": 41,
+          "depth": 2
+        },
+        {
+          "title": "2.5.1  基于任务的并行处理",
+          "pdf_page": 41,
+          "depth": 3
+        },
+        {
+          "title": "2.5.2  基于数据的并行处理",
+          "pdf_page": 43,
+          "depth": 3
+        },
+        {
+          "title": "2.6  弗林分类法",
+          "pdf_page": 45,
+          "depth": 2
+        },
+        {
+          "title": "2.7  常用的并行模式",
+          "pdf_page": 46,
+          "depth": 2
+        },
+        {
+          "title": "2.7.1  基于循环的模式",
+          "pdf_page": 46,
+          "depth": 3
+        },
+        {
+          "title": "2.7.2  派生／汇集模式",
+          "pdf_page": 47,
+          "depth": 3
+        },
+        {
+          "title": "2.7.3  分条／分块",
+          "pdf_page": 49,
+          "depth": 3
+        },
+        {
+          "title": "2.7.4  分而治之",
+          "pdf_page": 50,
+          "depth": 3
+        },
+        {
+          "title": "2.8  本章小结",
+          "pdf_page": 50,
+          "depth": 2
+        },
+        {
+          "title": "第3章  CUDA硬件概述",
+          "pdf_page": 51,
+          "depth": 1
+        },
+        {
+          "title": "3.1  PC架构",
+          "pdf_page": 51,
+          "depth": 2
+        },
+        {
+          "title": "3.2  GPU硬件结构",
+          "pdf_page": 55,
+          "depth": 2
+        },
+        {
+          "title": "3.3  CPU与GPU",
+          "pdf_page": 57,
+          "depth": 2
+        },
+        {
+          "title": "3.4  GPU计算能力",
+          "pdf_page": 58,
+          "depth": 2
+        },
+        {
+          "title": "3.4.1  计算能力1.0",
+          "pdf_page": 58,
+          "depth": 3
+        },
+        {
+          "title": "3.4.2  计算能力1.1",
+          "pdf_page": 59,
+          "depth": 3
+        },
+        {
+          "title": "3.4.3  计算能力1.2",
+          "pdf_page": 60,
+          "depth": 3
+        },
+        {
+          "title": "3.4.4  计算能力1.3",
+          "pdf_page": 60,
+          "depth": 3
+        },
+        {
+          "title": "3.4.5  计算能力2.0",
+          "pdf_page": 60,
+          "depth": 3
+        },
+        {
+          "title": "3.4.6  计算能力2.1",
+          "pdf_page": 62,
+          "depth": 3
+        },
+        {
+          "title": "第4章  CUDA环境搭建",
+          "pdf_page": 64,
+          "depth": 1
+        },
+        {
+          "title": "4.1  简介",
+          "pdf_page": 64,
+          "depth": 2
+        },
+        {
+          "title": "4.2  在Windows下安装软件开发工具包",
+          "pdf_page": 64,
+          "depth": 2
+        },
+        {
+          "title": "4.3  Visual Studio",
+          "pdf_page": 65,
+          "depth": 2
+        },
+        {
+          "title": "4.3.1  工程",
+          "pdf_page": 65,
+          "depth": 3
+        },
+        {
+          "title": "4.3.2  64位用户",
+          "pdf_page": 65,
+          "depth": 3
+        },
+        {
+          "title": "图书说明",
+          "pdf_page": 66,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "filename": "Hybrid MPI and OpenMP Parallel Programming.SC2013.slides.pdf",
+      "bytes": 7042416,
+      "pages": 175,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 778,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 536,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 44,
+          "characters": 739,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 88,
+          "characters": 1131,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 132,
+          "characters": 789,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 175,
+          "characters": 1305,
+          "quality": "text_available_unverified"
+        }
+      ],
+      "outline": []
+    },
+    {
+      "filename": "国产CPU深度研究报告.pdf",
+      "bytes": 7668504,
+      "pages": 110,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 77,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 144,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 28,
+          "characters": 417,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 56,
+          "characters": 828,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 83,
+          "characters": 826,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 110,
+          "characters": 152,
+          "quality": "text_available_unverified"
+        }
+      ],
+      "outline": []
+    },
+    {
+      "filename": "大规模并行处理器编程实战.pdf",
+      "bytes": 34421224,
+      "pages": 225,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 57,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 113,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 169,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 225,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        }
+      ],
+      "outline": [
+        {
+          "title": "前言\r",
+          "pdf_page": 6,
+          "depth": 0
+        },
+        {
+          "title": "目录\r",
+          "pdf_page": 11,
+          "depth": 0
+        },
+        {
+          "title": "11 OpenCL简介\r",
+          "pdf_page": 185,
+          "depth": 0
+        },
+        {
+          "title": "11.1 背景\r",
+          "pdf_page": 186,
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "filename": "并行算法设计与性能优化-试读.pdf",
+      "bytes": 12908478,
+      "pages": 31,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 82,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 8,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 16,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 24,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 31,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        }
+      ],
+      "outline": []
+    },
+    {
+      "filename": "计算机体系结构：量化研究方法（第五版）.pdf",
+      "bytes": 32260415,
+      "pages": 612,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 154,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 307,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 460,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 612,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        }
+      ],
+      "outline": [
+        {
+          "title": "对本书的赞誉",
+          "pdf_page": 1,
+          "depth": 0
+        },
+        {
+          "title": "作者简介",
+          "pdf_page": 3,
+          "depth": 0
+        },
+        {
+          "title": "序言",
+          "pdf_page": 5,
+          "depth": 0
+        },
+        {
+          "title": "前言",
+          "pdf_page": 7,
+          "depth": 0
+        },
+        {
+          "title": "致谢",
+          "pdf_page": 13,
+          "depth": 0
+        },
+        {
+          "title": "第1章  量化设计与分析基础",
+          "pdf_page": 18,
+          "depth": 0
+        },
+        {
+          "title": "1.1  引言",
+          "pdf_page": 19,
+          "depth": 1
+        },
+        {
+          "title": "1.2  计算机的分类",
+          "pdf_page": 21,
+          "depth": 1
+        },
+        {
+          "title": "1.2.1  个人移动设备",
+          "pdf_page": 22,
+          "depth": 2
+        },
+        {
+          "title": "1.2.2  桌面计算",
+          "pdf_page": 22,
+          "depth": 2
+        },
+        {
+          "title": "1.2.3  服务器",
+          "pdf_page": 23,
+          "depth": 2
+        },
+        {
+          "title": "1.2.4  集群／仓库级计算机",
+          "pdf_page": 23,
+          "depth": 2
+        },
+        {
+          "title": "1.2.5  嵌入式计算机",
+          "pdf_page": 24,
+          "depth": 2
+        },
+        {
+          "title": "1.2.6  并行度与并行体系结构的分类",
+          "pdf_page": 24,
+          "depth": 2
+        },
+        {
+          "title": "1.3  计算机体系结构的定义",
+          "pdf_page": 25,
+          "depth": 1
+        },
+        {
+          "title": "1.3.1  指令集体系结构：计算机体系结构的近距离审视",
+          "pdf_page": 26,
+          "depth": 2
+        },
+        {
+          "title": "1.3.2  真正的计算机体系结构：设计满足目标和功能需求的组成和硬件",
+          "pdf_page": 29,
+          "depth": 2
+        },
+        {
+          "title": "1.4  技术趋势",
+          "pdf_page": 30,
+          "depth": 1
+        },
+        {
+          "title": "1.4.1  性能趋势：带宽胜过延迟",
+          "pdf_page": 32,
+          "depth": 2
+        },
+        {
+          "title": "1.4.2  晶体管性能与连线的发展",
+          "pdf_page": 34,
+          "depth": 2
+        },
+        {
+          "title": "1.5  集成电路中的功率和能耗趋势",
+          "pdf_page": 34,
+          "depth": 1
+        },
+        {
+          "title": "1.5.1  功率和能耗：系统观点",
+          "pdf_page": 34,
+          "depth": 2
+        },
+        {
+          "title": "1.5.2  微处理器内部的能耗和功率",
+          "pdf_page": 35,
+          "depth": 2
+        },
+        {
+          "title": "1.6  成本趋势",
+          "pdf_page": 38,
+          "depth": 1
+        },
+        {
+          "title": "1.6.1  时间、产量和大众化的影响",
+          "pdf_page": 38,
+          "depth": 2
+        },
+        {
+          "title": "1.6.2  集成电路的成本",
+          "pdf_page": 39,
+          "depth": 2
+        },
+        {
+          "title": "1.6.3  成本与价格",
+          "pdf_page": 43,
+          "depth": 2
+        },
+        {
+          "title": "1.6.4  制造成本与运行成本",
+          "pdf_page": 43,
+          "depth": 2
+        },
+        {
+          "title": "1.7  可信任度",
+          "pdf_page": 43,
+          "depth": 1
+        },
+        {
+          "title": "1.8  性能的测量、报告和汇总",
+          "pdf_page": 45,
+          "depth": 1
+        },
+        {
+          "title": "1.8.1  基准测试",
+          "pdf_page": 46,
+          "depth": 2
+        },
+        {
+          "title": "1.8.2  报告性能测试结果",
+          "pdf_page": 49,
+          "depth": 2
+        },
+        {
+          "title": "1.8.3  性能结果汇总",
+          "pdf_page": 50,
+          "depth": 2
+        },
+        {
+          "title": "1.9  计算机设计的量化原理",
+          "pdf_page": 51,
+          "depth": 1
+        },
+        {
+          "title": "1.9.1  充分利用并行",
+          "pdf_page": 52,
+          "depth": 2
+        },
+        {
+          "title": "1.9.2  局域性原理",
+          "pdf_page": 52,
+          "depth": 2
+        },
+        {
+          "title": "1.9.3  重点关注常见情形",
+          "pdf_page": 52,
+          "depth": 2
+        },
+        {
+          "title": "1.9.4  Amdahl定律",
+          "pdf_page": 53,
+          "depth": 2
+        },
+        {
+          "title": "1.9.5  处理器性能公式",
+          "pdf_page": 55,
+          "depth": 2
+        },
+        {
+          "title": "1.10  融会贯通：性能、价格和功耗",
+          "pdf_page": 57,
+          "depth": 1
+        },
+        {
+          "title": "1.11  谬论与易犯错误",
+          "pdf_page": 59,
+          "depth": 1
+        },
+        {
+          "title": "1.12  结语",
+          "pdf_page": 63,
+          "depth": 1
+        },
+        {
+          "title": "1.13  历史回顾与参考文献",
+          "pdf_page": 64,
+          "depth": 1
+        },
+        {
+          "title": "第2章  存储器层次结构设计",
+          "pdf_page": 70,
+          "depth": 0
+        },
+        {
+          "title": "2.1  引言",
+          "pdf_page": 71,
+          "depth": 1
+        },
+        {
+          "title": "2.2  缓存性能的10种高级优化方法",
+          "pdf_page": 76,
+          "depth": 1
+        },
+        {
+          "title": "2.2.1  第一种优化：小而简单的第一级缓存，用以缩短命中时间、降低功率",
+          "pdf_page": 76,
+          "depth": 2
+        },
+        {
+          "title": "2.2.2  第二种优化：采用路预测以缩短命中时间",
+          "pdf_page": 78,
+          "depth": 2
+        },
+        {
+          "title": "2.2.3  第三种优化：实现缓存访问的流水化，以提高缓存带宽",
+          "pdf_page": 78,
+          "depth": 2
+        },
+        {
+          "title": "2.2.4  第四种优化：采用无阻塞缓存，以提高缓存带宽",
+          "pdf_page": 79,
+          "depth": 2
+        },
+        {
+          "title": "2.2.5  第五种优化：采用多种缓存以提高缓存带宽",
+          "pdf_page": 81,
+          "depth": 2
+        },
+        {
+          "title": "2.2.6  第六种优化：关键字优先和提前重启动以降低缺失代价",
+          "pdf_page": 81,
+          "depth": 2
+        },
+        {
+          "title": "2.2.7  第七种优化：合并写缓冲区以降低缺失代价",
+          "pdf_page": 82,
+          "depth": 2
+        },
+        {
+          "title": "2.2.8  第八种优化：采用编译器优化以降低缺失率",
+          "pdf_page": 83,
+          "depth": 2
+        },
+        {
+          "title": "2.2.9  第九种优化：对指令和数据进行硬件预取，以降低缺失代价或缺失率",
+          "pdf_page": 85,
+          "depth": 2
+        },
+        {
+          "title": "2.2.10  第十种优化：用编译器控制预取，以降低缺失代价或缺失率",
+          "pdf_page": 86,
+          "depth": 2
+        },
+        {
+          "title": "2.2.11  缓存优化小结",
+          "pdf_page": 89,
+          "depth": 2
+        },
+        {
+          "title": "2.3  存储器技术与优化",
+          "pdf_page": 89,
+          "depth": 1
+        },
+        {
+          "title": "2.3.1  SRAM技术",
+          "pdf_page": 90,
+          "depth": 2
+        },
+        {
+          "title": "2.3.2  DRAM技术",
+          "pdf_page": 90,
+          "depth": 2
+        },
+        {
+          "title": "2.3.3  提高DRAM芯片内部的存储器性能",
+          "pdf_page": 92,
+          "depth": 2
+        },
+        {
+          "title": "2.3.4  降低SDRAM中的功耗",
+          "pdf_page": 94,
+          "depth": 2
+        },
+        {
+          "title": "2.3.5  闪存",
+          "pdf_page": 94,
+          "depth": 2
+        },
+        {
+          "title": "2.3.6  提高存储器系统的可靠性",
+          "pdf_page": 95,
+          "depth": 2
+        },
+        {
+          "title": "2.4  保护：虚拟存储器和虚拟机",
+          "pdf_page": 96,
+          "depth": 1
+        },
+        {
+          "title": "2.4.1  通过虚拟存储器提供保护",
+          "pdf_page": 96,
+          "depth": 2
+        },
+        {
+          "title": "2.4.2  通过虚拟机提供保护",
+          "pdf_page": 98,
+          "depth": 2
+        },
+        {
+          "title": "2.4.3  对虚拟机监视器的要求",
+          "pdf_page": 99,
+          "depth": 2
+        },
+        {
+          "title": "2.4.4  虚拟机（缺少）的指令集体系结构支持",
+          "pdf_page": 99,
+          "depth": 2
+        },
+        {
+          "title": "2.4.5  虚拟机对虚拟存储器和I/O的影响",
+          "pdf_page": 100,
+          "depth": 2
+        },
+        {
+          "title": "2.4.6  VMM实例：Xen虚拟机",
+          "pdf_page": 101,
+          "depth": 2
+        },
+        {
+          "title": "2.5  交叉问题：存储器层次结构的设计",
+          "pdf_page": 101,
+          "depth": 1
+        },
+        {
+          "title": "2.5.1  保护和指令集体系结构",
+          "pdf_page": 101,
+          "depth": 2
+        },
+        {
+          "title": "2.5.2  缓存数据的一致性",
+          "pdf_page": 102,
+          "depth": 2
+        },
+        {
+          "title": "2.6  融会贯通：ARMCCortex-A8和Intel Core i7中的存储器层次结构",
+          "pdf_page": 102,
+          "depth": 1
+        },
+        {
+          "title": "2.6.1  ARM Cortex-A8",
+          "pdf_page": 103,
+          "depth": 2
+        },
+        {
+          "title": "2.6.2  Intel Core i7",
+          "pdf_page": 106,
+          "depth": 2
+        },
+        {
+          "title": "2.7  谬论与易犯错误",
+          "pdf_page": 112,
+          "depth": 1
+        },
+        {
+          "title": "2.8  结语：展望",
+          "pdf_page": 115,
+          "depth": 1
+        },
+        {
+          "title": "2.9  历史回顾与参考文献",
+          "pdf_page": 116,
+          "depth": 1
+        },
+        {
+          "title": "第3章  指令级并行及其开发",
+          "pdf_page": 126,
+          "depth": 0
+        },
+        {
+          "title": "3.1  指令级并行：概念与挑战",
+          "pdf_page": 127,
+          "depth": 1
+        },
+        {
+          "title": "3.1.1  什么是指令级并行",
+          "pdf_page": 128,
+          "depth": 2
+        },
+        {
+          "title": "3.1.2  数据相关与冒险",
+          "pdf_page": 128,
+          "depth": 2
+        },
+        {
+          "title": "3.1.3  控制相关",
+          "pdf_page": 131,
+          "depth": 2
+        },
+        {
+          "title": "3.2  揭示ILP的基本编译器技术",
+          "pdf_page": 133,
+          "depth": 1
+        },
+        {
+          "title": "3.2.1  基本流水线调度和循环展开",
+          "pdf_page": 133,
+          "depth": 2
+        },
+        {
+          "title": "3.2.2  循环展开与调度小结",
+          "pdf_page": 136,
+          "depth": 2
+        },
+        {
+          "title": "3.3  用高级分支预测降低分支成本",
+          "pdf_page": 137,
+          "depth": 1
+        },
+        {
+          "title": "3.3.1  竞赛预测器：局部预测器与全局预测器的自适应联合",
+          "pdf_page": 139,
+          "depth": 2
+        },
+        {
+          "title": "3.3.2  Intel Core i7分支预测器",
+          "pdf_page": 140,
+          "depth": 2
+        },
+        {
+          "title": "3.4  用动态调度克服数据冒险",
+          "pdf_page": 141,
+          "depth": 1
+        },
+        {
+          "title": "3.4.1  动态调度：思想",
+          "pdf_page": 141,
+          "depth": 2
+        },
+        {
+          "title": "3.4.2  使用Tomasulo算法进行动态调度",
+          "pdf_page": 143,
+          "depth": 2
+        },
+        {
+          "title": "3.5  动态调度：示例和算法",
+          "pdf_page": 147,
+          "depth": 1
+        },
+        {
+          "title": "3.5.1  Tomasulo算法：细节",
+          "pdf_page": 149,
+          "depth": 2
+        },
+        {
+          "title": "3.5.2  Tomasulo算法：基于循环的示例",
+          "pdf_page": 150,
+          "depth": 2
+        },
+        {
+          "title": "3.6  基于硬件的推测",
+          "pdf_page": 152,
+          "depth": 1
+        },
+        {
+          "title": "3.7  以多发射和静态调度来开发ILP",
+          "pdf_page": 160,
+          "depth": 1
+        },
+        {
+          "title": "3.8  以动态调度、多发射和推测来开发ILP",
+          "pdf_page": 163,
+          "depth": 1
+        },
+        {
+          "title": "3.9  用于指令传送和推测的高级技术",
+          "pdf_page": 167,
+          "depth": 1
+        },
+        {
+          "title": "3.9.1  提高指令提取带宽",
+          "pdf_page": 167,
+          "depth": 2
+        },
+        {
+          "title": "3.9.2  推测：实现问题与扩展",
+          "pdf_page": 172,
+          "depth": 2
+        },
+        {
+          "title": "3.10  ILP局限性的研究",
+          "pdf_page": 175,
+          "depth": 1
+        },
+        {
+          "title": "3.10.1  硬件模型",
+          "pdf_page": 175,
+          "depth": 2
+        },
+        {
+          "title": "3.10.2  可实现处理器上ILP的局限性",
+          "pdf_page": 177,
+          "depth": 2
+        },
+        {
+          "title": "3.10.3  超越本研究的局限",
+          "pdf_page": 180,
+          "depth": 2
+        },
+        {
+          "title": "3.11  交叉问题：ILP方法与存储器系统",
+          "pdf_page": 181,
+          "depth": 1
+        },
+        {
+          "title": "3.11.1  硬件推测与软件推测",
+          "pdf_page": 181,
+          "depth": 2
+        },
+        {
+          "title": "3.11.2  推测执行与存储器系统",
+          "pdf_page": 182,
+          "depth": 2
+        },
+        {
+          "title": "3.12  多线程：开发线程级并行提高单处理器吞吐量",
+          "pdf_page": 182,
+          "depth": 1
+        },
+        {
+          "title": "3.12.1  细粒度多线程在Sun T1上的效果",
+          "pdf_page": 185,
+          "depth": 2
+        },
+        {
+          "title": "3.12.2  同时多线程在超标量处理器上的效果",
+          "pdf_page": 187,
+          "depth": 2
+        },
+        {
+          "title": "3.13  融会贯通：Intel Core i7和ARM Cortex-A8",
+          "pdf_page": 190,
+          "depth": 1
+        },
+        {
+          "title": "3.13.1  ARM Cortex-A8",
+          "pdf_page": 190,
+          "depth": 2
+        },
+        {
+          "title": "3.13.2  Intel Core i7",
+          "pdf_page": 193,
+          "depth": 2
+        },
+        {
+          "title": "3.14  谬论与易犯错误",
+          "pdf_page": 196,
+          "depth": 1
+        },
+        {
+          "title": "3.15  结语：前路何方",
+          "pdf_page": 199,
+          "depth": 1
+        },
+        {
+          "title": "3.16  历史回顾与参考文献",
+          "pdf_page": 200,
+          "depth": 1
+        },
+        {
+          "title": "第4章  向量、SIMD和GPU体系结构中的数据级并行",
+          "pdf_page": 210,
+          "depth": 0
+        },
+        {
+          "title": "4.1  引言",
+          "pdf_page": 211,
+          "depth": 1
+        },
+        {
+          "title": "4.2  向量体系结构",
+          "pdf_page": 212,
+          "depth": 1
+        },
+        {
+          "title": "4.2.1  VMIPS",
+          "pdf_page": 213,
+          "depth": 2
+        },
+        {
+          "title": "4.2.2  向量处理器如何工作：一个示例",
+          "pdf_page": 215,
+          "depth": 2
+        },
+        {
+          "title": "4.2.3  向量执行时间",
+          "pdf_page": 216,
+          "depth": 2
+        },
+        {
+          "title": "4.2.4  多条车道：每个时钟周期超过一个元素",
+          "pdf_page": 218,
+          "depth": 2
+        },
+        {
+          "title": "4.2.5  向量长度寄存器：处理不等于64的循环",
+          "pdf_page": 220,
+          "depth": 2
+        },
+        {
+          "title": "4.2.6  向量遮罩寄存器：处理向量循环中的IF语句",
+          "pdf_page": 221,
+          "depth": 2
+        },
+        {
+          "title": "4.2.7  内存组：为向量载入／存储单元提供带宽",
+          "pdf_page": 222,
+          "depth": 2
+        },
+        {
+          "title": "4.2.8  步幅：处理向量体系结构中的多维数组",
+          "pdf_page": 223,
+          "depth": 2
+        },
+        {
+          "title": "4.2.9  集中一分散：在向量体系结构中处理稀疏矩阵",
+          "pdf_page": 224,
+          "depth": 2
+        },
+        {
+          "title": "4.2.10  向量体系结构编程",
+          "pdf_page": 225,
+          "depth": 2
+        },
+        {
+          "title": "4.3  SIMD指令集多媒体扩展",
+          "pdf_page": 226,
+          "depth": 1
+        },
+        {
+          "title": "4.3.1  多媒体SIMD体系结构编程",
+          "pdf_page": 229,
+          "depth": 2
+        },
+        {
+          "title": "4.3.2  Roofline可视性能模型",
+          "pdf_page": 229,
+          "depth": 2
+        },
+        {
+          "title": "4.4  图形处理器",
+          "pdf_page": 231,
+          "depth": 1
+        },
+        {
+          "title": "4.4.1  GPU编程",
+          "pdf_page": 231,
+          "depth": 2
+        },
+        {
+          "title": "4.4.2  NVIDIA GPU计算结构",
+          "pdf_page": 233,
+          "depth": 2
+        },
+        {
+          "title": "4.4.3  NVIDA GPU指令集体系结构",
+          "pdf_page": 239,
+          "depth": 2
+        },
+        {
+          "title": "4.4.4  GPU中的条件分支",
+          "pdf_page": 241,
+          "depth": 2
+        },
+        {
+          "title": "4.4.5  NVIDIA GPU存储器结构",
+          "pdf_page": 243,
+          "depth": 2
+        },
+        {
+          "title": "4.4.6  Fermi GPU体系结构中的创新",
+          "pdf_page": 245,
+          "depth": 2
+        },
+        {
+          "title": "4.4.7  向量体系结构与GPU的相似与不同",
+          "pdf_page": 247,
+          "depth": 2
+        },
+        {
+          "title": "4.4.8  多媒体SIMD计算机与GPU之间的相似与不同",
+          "pdf_page": 250,
+          "depth": 2
+        },
+        {
+          "title": "4.4.9  小结",
+          "pdf_page": 250,
+          "depth": 2
+        },
+        {
+          "title": "4.5  检测与增强循环强并行",
+          "pdf_page": 252,
+          "depth": 1
+        },
+        {
+          "title": "4.5.1  查找相关",
+          "pdf_page": 255,
+          "depth": 2
+        },
+        {
+          "title": "4.5.2  消除相关计算",
+          "pdf_page": 257,
+          "depth": 2
+        },
+        {
+          "title": "4.6  交叉问题",
+          "pdf_page": 257,
+          "depth": 1
+        },
+        {
+          "title": "4.6.1  能耗与DLP：慢而宽与快而窄",
+          "pdf_page": 257,
+          "depth": 2
+        },
+        {
+          "title": "4.6.2  分组存储器和图形存储器",
+          "pdf_page": 258,
+          "depth": 2
+        },
+        {
+          "title": "4.6.3  步幅访问和TLB缺失",
+          "pdf_page": 258,
+          "depth": 2
+        },
+        {
+          "title": "4.7  融会贯通：移动与服务器GPU、Tesla与Core i7",
+          "pdf_page": 258,
+          "depth": 1
+        },
+        {
+          "title": "4.8  谬论与易犯错误",
+          "pdf_page": 264,
+          "depth": 1
+        },
+        {
+          "title": "4.9  结语",
+          "pdf_page": 265,
+          "depth": 1
+        },
+        {
+          "title": "4.10  历史回顾与参考文献",
+          "pdf_page": 267,
+          "depth": 1
+        },
+        {
+          "title": "第5章  线程级并行",
+          "pdf_page": 273,
+          "depth": 0
+        },
+        {
+          "title": "5.1  引言",
+          "pdf_page": 274,
+          "depth": 1
+        },
+        {
+          "title": "5.1.1  多处理器体系结构：问题与方法",
+          "pdf_page": 275,
+          "depth": 2
+        },
+        {
+          "title": "5.1.2  并行处理的挑战",
+          "pdf_page": 277,
+          "depth": 2
+        },
+        {
+          "title": "5.2  集中式共享存储器体系结构",
+          "pdf_page": 279,
+          "depth": 1
+        },
+        {
+          "title": "5.2.1  什么是多处理器缓存一致性",
+          "pdf_page": 280,
+          "depth": 2
+        },
+        {
+          "title": "5.2.2  一致性的基本实现方案",
+          "pdf_page": 281,
+          "depth": 2
+        },
+        {
+          "title": "5.2.3  监听一致性协议",
+          "pdf_page": 282,
+          "depth": 2
+        },
+        {
+          "title": "5.2.4  基本实现技术",
+          "pdf_page": 282,
+          "depth": 2
+        },
+        {
+          "title": "5.2.5  示例协议",
+          "pdf_page": 284,
+          "depth": 2
+        },
+        {
+          "title": "5.2.6  基本一致性协议的扩展",
+          "pdf_page": 287,
+          "depth": 2
+        },
+        {
+          "title": "5.2.7  对称共享存储器多处理器与监听协议的局限性",
+          "pdf_page": 288,
+          "depth": 2
+        },
+        {
+          "title": "5.2.8  实施监听缓存一致性",
+          "pdf_page": 289,
+          "depth": 2
+        },
+        {
+          "title": "5.3  对称共享存储器多处理器的性能",
+          "pdf_page": 290,
+          "depth": 1
+        },
+        {
+          "title": "5.3.1  商业工作负载",
+          "pdf_page": 291,
+          "depth": 2
+        },
+        {
+          "title": "5.3.2  商业工作负载的性能测量",
+          "pdf_page": 292,
+          "depth": 2
+        },
+        {
+          "title": "5.3.3  多重编程和操作系统工作负载",
+          "pdf_page": 296,
+          "depth": 2
+        },
+        {
+          "title": "5.3.4  多重编程和操作系统工作负载的性能",
+          "pdf_page": 297,
+          "depth": 2
+        },
+        {
+          "title": "5.4  分布式共享存储器和目录式一致性",
+          "pdf_page": 299,
+          "depth": 1
+        },
+        {
+          "title": "5.4.1  目录式缓存一致性协议：基础知识",
+          "pdf_page": 300,
+          "depth": 2
+        },
+        {
+          "title": "5.4.2  目录式协议举例",
+          "pdf_page": 302,
+          "depth": 2
+        },
+        {
+          "title": "5.5  同步：基础知识",
+          "pdf_page": 305,
+          "depth": 1
+        },
+        {
+          "title": "5.5.1  基本硬件原语",
+          "pdf_page": 305,
+          "depth": 2
+        },
+        {
+          "title": "5.5.2  使用一致性实现锁",
+          "pdf_page": 306,
+          "depth": 2
+        },
+        {
+          "title": "5.6  存储器连贯性模型：简介",
+          "pdf_page": 308,
+          "depth": 1
+        },
+        {
+          "title": "5.6.1  程序员的观点",
+          "pdf_page": 309,
+          "depth": 2
+        },
+        {
+          "title": "5.6.2  宽松连贯性模型：基础知识",
+          "pdf_page": 310,
+          "depth": 2
+        },
+        {
+          "title": "5.6.3  关于连贯性模型的最后说明",
+          "pdf_page": 310,
+          "depth": 2
+        },
+        {
+          "title": "5.7  交叉问题",
+          "pdf_page": 311,
+          "depth": 1
+        },
+        {
+          "title": "5.7.1  编译器优化与连贯性模型",
+          "pdf_page": 311,
+          "depth": 2
+        },
+        {
+          "title": "5.7.2  利用推测来隐藏严格连贯性模型中的延迟",
+          "pdf_page": 311,
+          "depth": 2
+        },
+        {
+          "title": "5.7.3  包含性及其实现",
+          "pdf_page": 312,
+          "depth": 2
+        },
+        {
+          "title": "5.7.4  利用多重处理和多线程的性能增益",
+          "pdf_page": 312,
+          "depth": 2
+        },
+        {
+          "title": "5.8  融会贯通：多核处理器及其性能",
+          "pdf_page": 314,
+          "depth": 1
+        },
+        {
+          "title": "5.9  谬论与易犯错误",
+          "pdf_page": 318,
+          "depth": 1
+        },
+        {
+          "title": "5.10  结语",
+          "pdf_page": 321,
+          "depth": 1
+        },
+        {
+          "title": "5.11  历史回顾与参考文献",
+          "pdf_page": 323,
+          "depth": 1
+        },
+        {
+          "title": "第6章  以仓库级计算机开发请求级、数据级并行",
+          "pdf_page": 336,
+          "depth": 0
+        },
+        {
+          "title": "6.1  引言",
+          "pdf_page": 337,
+          "depth": 1
+        },
+        {
+          "title": "6.2  仓库级计算机的编程模型与工作负载",
+          "pdf_page": 340,
+          "depth": 1
+        },
+        {
+          "title": "6.3  仓库级计算机的计算机体系结构",
+          "pdf_page": 344,
+          "depth": 1
+        },
+        {
+          "title": "6.3.1  存储",
+          "pdf_page": 345,
+          "depth": 2
+        },
+        {
+          "title": "6.3.2  阵列交换机",
+          "pdf_page": 345,
+          "depth": 2
+        },
+        {
+          "title": "6.3.3  WSC存储器层次结构",
+          "pdf_page": 346,
+          "depth": 2
+        },
+        {
+          "title": "6.4  仓库级计算机的物理基础设施与成本",
+          "pdf_page": 348,
+          "depth": 1
+        },
+        {
+          "title": "6.4.1  测量WSC的效率",
+          "pdf_page": 351,
+          "depth": 2
+        },
+        {
+          "title": "6.4.2  WSC的成本",
+          "pdf_page": 352,
+          "depth": 2
+        },
+        {
+          "title": "6.5  云计算：公用计算的回报",
+          "pdf_page": 355,
+          "depth": 1
+        },
+        {
+          "title": "6.6  交叉问题",
+          "pdf_page": 359,
+          "depth": 1
+        },
+        {
+          "title": "6.6.1  成为瓶颈的WSC网络",
+          "pdf_page": 359,
+          "depth": 2
+        },
+        {
+          "title": "6.6.2  在服务器内部高效利用能量",
+          "pdf_page": 360,
+          "depth": 2
+        },
+        {
+          "title": "6.7  融会贯通：Google仓库级计算机",
+          "pdf_page": 361,
+          "depth": 1
+        },
+        {
+          "title": "6.7.1  集装箱",
+          "pdf_page": 361,
+          "depth": 2
+        },
+        {
+          "title": "6.7.2  Google WSC中的冷却与供电",
+          "pdf_page": 363,
+          "depth": 2
+        },
+        {
+          "title": "6.7.3  Google WSC中的服务器",
+          "pdf_page": 365,
+          "depth": 2
+        },
+        {
+          "title": "6.7.4  Google WSC中的联网",
+          "pdf_page": 365,
+          "depth": 2
+        },
+        {
+          "title": "6.7.5  Google WSC的监控与修复",
+          "pdf_page": 366,
+          "depth": 2
+        },
+        {
+          "title": "6.7.6  小结",
+          "pdf_page": 366,
+          "depth": 2
+        },
+        {
+          "title": "6.8  谬论与易犯错误",
+          "pdf_page": 367,
+          "depth": 1
+        },
+        {
+          "title": "6.9  结语",
+          "pdf_page": 370,
+          "depth": 1
+        },
+        {
+          "title": "6.10  历史回顾与参考文献",
+          "pdf_page": 371,
+          "depth": 1
+        },
+        {
+          "title": "附录A  指令集基本原理",
+          "pdf_page": 382,
+          "depth": 0
+        },
+        {
+          "title": "A.1  引言",
+          "pdf_page": 383,
+          "depth": 1
+        },
+        {
+          "title": "A.2  指令集体系结构的分类",
+          "pdf_page": 383,
+          "depth": 1
+        },
+        {
+          "title": "A.3  存储器寻址",
+          "pdf_page": 386,
+          "depth": 1
+        },
+        {
+          "title": "A.4  操作数的类型与大小",
+          "pdf_page": 391,
+          "depth": 1
+        },
+        {
+          "title": "A.5  指令集中的操作",
+          "pdf_page": 392,
+          "depth": 1
+        },
+        {
+          "title": "A.6  控制流指令",
+          "pdf_page": 393,
+          "depth": 1
+        },
+        {
+          "title": "A.7  指令集编码",
+          "pdf_page": 397,
+          "depth": 1
+        },
+        {
+          "title": "A.8  交叉问题：编译器的角色",
+          "pdf_page": 399,
+          "depth": 1
+        },
+        {
+          "title": "A.9  融会贯通：MIPS体系结构",
+          "pdf_page": 405,
+          "depth": 1
+        },
+        {
+          "title": "A.10  谬论和易犯错误",
+          "pdf_page": 413,
+          "depth": 1
+        },
+        {
+          "title": "A.11  结语",
+          "pdf_page": 416,
+          "depth": 1
+        },
+        {
+          "title": "A.12  历史回顾与参考文献",
+          "pdf_page": 417,
+          "depth": 1
+        },
+        {
+          "title": "附录B  存储器层次结构回顾",
+          "pdf_page": 422,
+          "depth": 0
+        },
+        {
+          "title": "B.1  引言",
+          "pdf_page": 423,
+          "depth": 1
+        },
+        {
+          "title": "B.2  缓存性能",
+          "pdf_page": 433,
+          "depth": 1
+        },
+        {
+          "title": "B.3  6种基本的缓存优化",
+          "pdf_page": 438,
+          "depth": 1
+        },
+        {
+          "title": "B.4  虚拟存储器",
+          "pdf_page": 452,
+          "depth": 1
+        },
+        {
+          "title": "B.5  虚拟存储器的保护与示例",
+          "pdf_page": 458,
+          "depth": 1
+        },
+        {
+          "title": "B.6  谬论与易犯错误",
+          "pdf_page": 464,
+          "depth": 1
+        },
+        {
+          "title": "B.7  结语",
+          "pdf_page": 465,
+          "depth": 1
+        },
+        {
+          "title": "B.8  历史回顾与参考文献",
+          "pdf_page": 466,
+          "depth": 1
+        },
+        {
+          "title": "附录C  流水线：基础与中级概念",
+          "pdf_page": 471,
+          "depth": 0
+        },
+        {
+          "title": "C.1  引言",
+          "pdf_page": 472,
+          "depth": 1
+        },
+        {
+          "title": "C.2  流水化的主要阻碍——流水线冒险",
+          "pdf_page": 478,
+          "depth": 1
+        },
+        {
+          "title": "C.3  如何实现流水化",
+          "pdf_page": 493,
+          "depth": 1
+        },
+        {
+          "title": "C.4  妨碍流水线实现的难题",
+          "pdf_page": 502,
+          "depth": 1
+        },
+        {
+          "title": "C.5  扩展MIPS流水线，以处理多周期操作",
+          "pdf_page": 507,
+          "depth": 1
+        },
+        {
+          "title": "C.6  融会贯通：MIPS R4000流水线",
+          "pdf_page": 515,
+          "depth": 1
+        },
+        {
+          "title": "C.7  交叉问题",
+          "pdf_page": 521,
+          "depth": 1
+        },
+        {
+          "title": "C.8  谬论与易犯错误",
+          "pdf_page": 528,
+          "depth": 1
+        },
+        {
+          "title": "C.9  结语",
+          "pdf_page": 529,
+          "depth": 1
+        },
+        {
+          "title": "C.10  历史回顾与参考文献",
+          "pdf_page": 529,
+          "depth": 1
+        },
+        {
+          "title": "参考文献",
+          "pdf_page": 535,
+          "depth": 0
+        },
+        {
+          "title": "索引",
+          "pdf_page": 560,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "filename": "计算机系统结构量化研究方法第五版（中文版） (1).pdf",
+      "bytes": 24669933,
+      "pages": 612,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 154,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 307,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 460,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 612,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        }
+      ],
+      "outline": [
+        {
+          "title": "对本书的赞誉",
+          "pdf_page": 1,
+          "depth": 0
+        },
+        {
+          "title": "作者简介",
+          "pdf_page": 3,
+          "depth": 0
+        },
+        {
+          "title": "序言",
+          "pdf_page": 5,
+          "depth": 0
+        },
+        {
+          "title": "前言",
+          "pdf_page": 7,
+          "depth": 0
+        },
+        {
+          "title": "致谢",
+          "pdf_page": 13,
+          "depth": 0
+        },
+        {
+          "title": "第1章  量化设计与分析基础",
+          "pdf_page": 18,
+          "depth": 0
+        },
+        {
+          "title": "1.1  引言",
+          "pdf_page": 19,
+          "depth": 1
+        },
+        {
+          "title": "1.2  计算机的分类",
+          "pdf_page": 21,
+          "depth": 1
+        },
+        {
+          "title": "1.2.1  个人移动设备",
+          "pdf_page": 22,
+          "depth": 2
+        },
+        {
+          "title": "1.2.2  桌面计算",
+          "pdf_page": 22,
+          "depth": 2
+        },
+        {
+          "title": "1.2.3  服务器",
+          "pdf_page": 23,
+          "depth": 2
+        },
+        {
+          "title": "1.2.4  集群／仓库级计算机",
+          "pdf_page": 23,
+          "depth": 2
+        },
+        {
+          "title": "1.2.5  嵌入式计算机",
+          "pdf_page": 24,
+          "depth": 2
+        },
+        {
+          "title": "1.2.6  并行度与并行体系结构的分类",
+          "pdf_page": 24,
+          "depth": 2
+        },
+        {
+          "title": "1.3  计算机体系结构的定义",
+          "pdf_page": 25,
+          "depth": 1
+        },
+        {
+          "title": "1.3.1  指令集体系结构：计算机体系结构的近距离审视",
+          "pdf_page": 26,
+          "depth": 2
+        },
+        {
+          "title": "1.3.2  真正的计算机体系结构：设计满足目标和功能需求的组成和硬件",
+          "pdf_page": 29,
+          "depth": 2
+        },
+        {
+          "title": "1.4  技术趋势",
+          "pdf_page": 30,
+          "depth": 1
+        },
+        {
+          "title": "1.4.1  性能趋势：带宽胜过延迟",
+          "pdf_page": 32,
+          "depth": 2
+        },
+        {
+          "title": "1.4.2  晶体管性能与连线的发展",
+          "pdf_page": 34,
+          "depth": 2
+        },
+        {
+          "title": "1.5  集成电路中的功率和能耗趋势",
+          "pdf_page": 34,
+          "depth": 1
+        },
+        {
+          "title": "1.5.1  功率和能耗：系统观点",
+          "pdf_page": 34,
+          "depth": 2
+        },
+        {
+          "title": "1.5.2  微处理器内部的能耗和功率",
+          "pdf_page": 35,
+          "depth": 2
+        },
+        {
+          "title": "1.6  成本趋势",
+          "pdf_page": 38,
+          "depth": 1
+        },
+        {
+          "title": "1.6.1  时间、产量和大众化的影响",
+          "pdf_page": 38,
+          "depth": 2
+        },
+        {
+          "title": "1.6.2  集成电路的成本",
+          "pdf_page": 39,
+          "depth": 2
+        },
+        {
+          "title": "1.6.3  成本与价格",
+          "pdf_page": 43,
+          "depth": 2
+        },
+        {
+          "title": "1.6.4  制造成本与运行成本",
+          "pdf_page": 43,
+          "depth": 2
+        },
+        {
+          "title": "1.7  可信任度",
+          "pdf_page": 43,
+          "depth": 1
+        },
+        {
+          "title": "1.8  性能的测量、报告和汇总",
+          "pdf_page": 45,
+          "depth": 1
+        },
+        {
+          "title": "1.8.1  基准测试",
+          "pdf_page": 46,
+          "depth": 2
+        },
+        {
+          "title": "1.8.2  报告性能测试结果",
+          "pdf_page": 49,
+          "depth": 2
+        },
+        {
+          "title": "1.8.3  性能结果汇总",
+          "pdf_page": 50,
+          "depth": 2
+        },
+        {
+          "title": "1.9  计算机设计的量化原理",
+          "pdf_page": 51,
+          "depth": 1
+        },
+        {
+          "title": "1.9.1  充分利用并行",
+          "pdf_page": 52,
+          "depth": 2
+        },
+        {
+          "title": "1.9.2  局域性原理",
+          "pdf_page": 52,
+          "depth": 2
+        },
+        {
+          "title": "1.9.3  重点关注常见情形",
+          "pdf_page": 52,
+          "depth": 2
+        },
+        {
+          "title": "1.9.4  Amdahl定律",
+          "pdf_page": 53,
+          "depth": 2
+        },
+        {
+          "title": "1.9.5  处理器性能公式",
+          "pdf_page": 55,
+          "depth": 2
+        },
+        {
+          "title": "1.10  融会贯通：性能、价格和功耗",
+          "pdf_page": 57,
+          "depth": 1
+        },
+        {
+          "title": "1.11  谬论与易犯错误",
+          "pdf_page": 59,
+          "depth": 1
+        },
+        {
+          "title": "1.12  结语",
+          "pdf_page": 63,
+          "depth": 1
+        },
+        {
+          "title": "1.13  历史回顾与参考文献",
+          "pdf_page": 64,
+          "depth": 1
+        },
+        {
+          "title": "第2章  存储器层次结构设计",
+          "pdf_page": 70,
+          "depth": 0
+        },
+        {
+          "title": "2.1  引言",
+          "pdf_page": 71,
+          "depth": 1
+        },
+        {
+          "title": "2.2  缓存性能的10种高级优化方法",
+          "pdf_page": 76,
+          "depth": 1
+        },
+        {
+          "title": "2.2.1  第一种优化：小而简单的第一级缓存，用以缩短命中时间、降低功率",
+          "pdf_page": 76,
+          "depth": 2
+        },
+        {
+          "title": "2.2.2  第二种优化：采用路预测以缩短命中时间",
+          "pdf_page": 78,
+          "depth": 2
+        },
+        {
+          "title": "2.2.3  第三种优化：实现缓存访问的流水化，以提高缓存带宽",
+          "pdf_page": 78,
+          "depth": 2
+        },
+        {
+          "title": "2.2.4  第四种优化：采用无阻塞缓存，以提高缓存带宽",
+          "pdf_page": 79,
+          "depth": 2
+        },
+        {
+          "title": "2.2.5  第五种优化：采用多种缓存以提高缓存带宽",
+          "pdf_page": 81,
+          "depth": 2
+        },
+        {
+          "title": "2.2.6  第六种优化：关键字优先和提前重启动以降低缺失代价",
+          "pdf_page": 81,
+          "depth": 2
+        },
+        {
+          "title": "2.2.7  第七种优化：合并写缓冲区以降低缺失代价",
+          "pdf_page": 82,
+          "depth": 2
+        },
+        {
+          "title": "2.2.8  第八种优化：采用编译器优化以降低缺失率",
+          "pdf_page": 83,
+          "depth": 2
+        },
+        {
+          "title": "2.2.9  第九种优化：对指令和数据进行硬件预取，以降低缺失代价或缺失率",
+          "pdf_page": 85,
+          "depth": 2
+        },
+        {
+          "title": "2.2.10  第十种优化：用编译器控制预取，以降低缺失代价或缺失率",
+          "pdf_page": 86,
+          "depth": 2
+        },
+        {
+          "title": "2.2.11  缓存优化小结",
+          "pdf_page": 89,
+          "depth": 2
+        },
+        {
+          "title": "2.3  存储器技术与优化",
+          "pdf_page": 89,
+          "depth": 1
+        },
+        {
+          "title": "2.3.1  SRAM技术",
+          "pdf_page": 90,
+          "depth": 2
+        },
+        {
+          "title": "2.3.2  DRAM技术",
+          "pdf_page": 90,
+          "depth": 2
+        },
+        {
+          "title": "2.3.3  提高DRAM芯片内部的存储器性能",
+          "pdf_page": 92,
+          "depth": 2
+        },
+        {
+          "title": "2.3.4  降低SDRAM中的功耗",
+          "pdf_page": 94,
+          "depth": 2
+        },
+        {
+          "title": "2.3.5  闪存",
+          "pdf_page": 94,
+          "depth": 2
+        },
+        {
+          "title": "2.3.6  提高存储器系统的可靠性",
+          "pdf_page": 95,
+          "depth": 2
+        },
+        {
+          "title": "2.4  保护：虚拟存储器和虚拟机",
+          "pdf_page": 96,
+          "depth": 1
+        },
+        {
+          "title": "2.4.1  通过虚拟存储器提供保护",
+          "pdf_page": 96,
+          "depth": 2
+        },
+        {
+          "title": "2.4.2  通过虚拟机提供保护",
+          "pdf_page": 98,
+          "depth": 2
+        },
+        {
+          "title": "2.4.3  对虚拟机监视器的要求",
+          "pdf_page": 99,
+          "depth": 2
+        },
+        {
+          "title": "2.4.4  虚拟机（缺少）的指令集体系结构支持",
+          "pdf_page": 99,
+          "depth": 2
+        },
+        {
+          "title": "2.4.5  虚拟机对虚拟存储器和I/O的影响",
+          "pdf_page": 100,
+          "depth": 2
+        },
+        {
+          "title": "2.4.6  VMM实例：Xen虚拟机",
+          "pdf_page": 101,
+          "depth": 2
+        },
+        {
+          "title": "2.5  交叉问题：存储器层次结构的设计",
+          "pdf_page": 101,
+          "depth": 1
+        },
+        {
+          "title": "2.5.1  保护和指令集体系结构",
+          "pdf_page": 101,
+          "depth": 2
+        },
+        {
+          "title": "2.5.2  缓存数据的一致性",
+          "pdf_page": 102,
+          "depth": 2
+        },
+        {
+          "title": "2.6  融会贯通：ARMCCortex-A8和Intel Core i7中的存储器层次结构",
+          "pdf_page": 102,
+          "depth": 1
+        },
+        {
+          "title": "2.6.1  ARM Cortex-A8",
+          "pdf_page": 103,
+          "depth": 2
+        },
+        {
+          "title": "2.6.2  Intel Core i7",
+          "pdf_page": 106,
+          "depth": 2
+        },
+        {
+          "title": "2.7  谬论与易犯错误",
+          "pdf_page": 112,
+          "depth": 1
+        },
+        {
+          "title": "2.8  结语：展望",
+          "pdf_page": 115,
+          "depth": 1
+        },
+        {
+          "title": "2.9  历史回顾与参考文献",
+          "pdf_page": 116,
+          "depth": 1
+        },
+        {
+          "title": "第3章  指令级并行及其开发",
+          "pdf_page": 126,
+          "depth": 0
+        },
+        {
+          "title": "3.1  指令级并行：概念与挑战",
+          "pdf_page": 127,
+          "depth": 1
+        },
+        {
+          "title": "3.1.1  什么是指令级并行",
+          "pdf_page": 128,
+          "depth": 2
+        },
+        {
+          "title": "3.1.2  数据相关与冒险",
+          "pdf_page": 128,
+          "depth": 2
+        },
+        {
+          "title": "3.1.3  控制相关",
+          "pdf_page": 131,
+          "depth": 2
+        },
+        {
+          "title": "3.2  揭示ILP的基本编译器技术",
+          "pdf_page": 133,
+          "depth": 1
+        },
+        {
+          "title": "3.2.1  基本流水线调度和循环展开",
+          "pdf_page": 133,
+          "depth": 2
+        },
+        {
+          "title": "3.2.2  循环展开与调度小结",
+          "pdf_page": 136,
+          "depth": 2
+        },
+        {
+          "title": "3.3  用高级分支预测降低分支成本",
+          "pdf_page": 137,
+          "depth": 1
+        },
+        {
+          "title": "3.3.1  竞赛预测器：局部预测器与全局预测器的自适应联合",
+          "pdf_page": 139,
+          "depth": 2
+        },
+        {
+          "title": "3.3.2  Intel Core i7分支预测器",
+          "pdf_page": 140,
+          "depth": 2
+        },
+        {
+          "title": "3.4  用动态调度克服数据冒险",
+          "pdf_page": 141,
+          "depth": 1
+        },
+        {
+          "title": "3.4.1  动态调度：思想",
+          "pdf_page": 141,
+          "depth": 2
+        },
+        {
+          "title": "3.4.2  使用Tomasulo算法进行动态调度",
+          "pdf_page": 143,
+          "depth": 2
+        },
+        {
+          "title": "3.5  动态调度：示例和算法",
+          "pdf_page": 147,
+          "depth": 1
+        },
+        {
+          "title": "3.5.1  Tomasulo算法：细节",
+          "pdf_page": 149,
+          "depth": 2
+        },
+        {
+          "title": "3.5.2  Tomasulo算法：基于循环的示例",
+          "pdf_page": 150,
+          "depth": 2
+        },
+        {
+          "title": "3.6  基于硬件的推测",
+          "pdf_page": 152,
+          "depth": 1
+        },
+        {
+          "title": "3.7  以多发射和静态调度来开发ILP",
+          "pdf_page": 160,
+          "depth": 1
+        },
+        {
+          "title": "3.8  以动态调度、多发射和推测来开发ILP",
+          "pdf_page": 163,
+          "depth": 1
+        },
+        {
+          "title": "3.9  用于指令传送和推测的高级技术",
+          "pdf_page": 167,
+          "depth": 1
+        },
+        {
+          "title": "3.9.1  提高指令提取带宽",
+          "pdf_page": 167,
+          "depth": 2
+        },
+        {
+          "title": "3.9.2  推测：实现问题与扩展",
+          "pdf_page": 172,
+          "depth": 2
+        },
+        {
+          "title": "3.10  ILP局限性的研究",
+          "pdf_page": 175,
+          "depth": 1
+        },
+        {
+          "title": "3.10.1  硬件模型",
+          "pdf_page": 175,
+          "depth": 2
+        },
+        {
+          "title": "3.10.2  可实现处理器上ILP的局限性",
+          "pdf_page": 177,
+          "depth": 2
+        },
+        {
+          "title": "3.10.3  超越本研究的局限",
+          "pdf_page": 180,
+          "depth": 2
+        },
+        {
+          "title": "3.11  交叉问题：ILP方法与存储器系统",
+          "pdf_page": 181,
+          "depth": 1
+        },
+        {
+          "title": "3.11.1  硬件推测与软件推测",
+          "pdf_page": 181,
+          "depth": 2
+        },
+        {
+          "title": "3.11.2  推测执行与存储器系统",
+          "pdf_page": 182,
+          "depth": 2
+        },
+        {
+          "title": "3.12  多线程：开发线程级并行提高单处理器吞吐量",
+          "pdf_page": 182,
+          "depth": 1
+        },
+        {
+          "title": "3.12.1  细粒度多线程在Sun T1上的效果",
+          "pdf_page": 185,
+          "depth": 2
+        },
+        {
+          "title": "3.12.2  同时多线程在超标量处理器上的效果",
+          "pdf_page": 187,
+          "depth": 2
+        },
+        {
+          "title": "3.13  融会贯通：Intel Core i7和ARM Cortex-A8",
+          "pdf_page": 190,
+          "depth": 1
+        },
+        {
+          "title": "3.13.1  ARM Cortex-A8",
+          "pdf_page": 190,
+          "depth": 2
+        },
+        {
+          "title": "3.13.2  Intel Core i7",
+          "pdf_page": 193,
+          "depth": 2
+        },
+        {
+          "title": "3.14  谬论与易犯错误",
+          "pdf_page": 196,
+          "depth": 1
+        },
+        {
+          "title": "3.15  结语：前路何方",
+          "pdf_page": 199,
+          "depth": 1
+        },
+        {
+          "title": "3.16  历史回顾与参考文献",
+          "pdf_page": 200,
+          "depth": 1
+        },
+        {
+          "title": "第4章  向量、SIMD和GPU体系结构中的数据级并行",
+          "pdf_page": 210,
+          "depth": 0
+        },
+        {
+          "title": "4.1  引言",
+          "pdf_page": 211,
+          "depth": 1
+        },
+        {
+          "title": "4.2  向量体系结构",
+          "pdf_page": 212,
+          "depth": 1
+        },
+        {
+          "title": "4.2.1  VMIPS",
+          "pdf_page": 213,
+          "depth": 2
+        },
+        {
+          "title": "4.2.2  向量处理器如何工作：一个示例",
+          "pdf_page": 215,
+          "depth": 2
+        },
+        {
+          "title": "4.2.3  向量执行时间",
+          "pdf_page": 216,
+          "depth": 2
+        },
+        {
+          "title": "4.2.4  多条车道：每个时钟周期超过一个元素",
+          "pdf_page": 218,
+          "depth": 2
+        },
+        {
+          "title": "4.2.5  向量长度寄存器：处理不等于64的循环",
+          "pdf_page": 220,
+          "depth": 2
+        },
+        {
+          "title": "4.2.6  向量遮罩寄存器：处理向量循环中的IF语句",
+          "pdf_page": 221,
+          "depth": 2
+        },
+        {
+          "title": "4.2.7  内存组：为向量载入／存储单元提供带宽",
+          "pdf_page": 222,
+          "depth": 2
+        },
+        {
+          "title": "4.2.8  步幅：处理向量体系结构中的多维数组",
+          "pdf_page": 223,
+          "depth": 2
+        },
+        {
+          "title": "4.2.9  集中一分散：在向量体系结构中处理稀疏矩阵",
+          "pdf_page": 224,
+          "depth": 2
+        },
+        {
+          "title": "4.2.10  向量体系结构编程",
+          "pdf_page": 225,
+          "depth": 2
+        },
+        {
+          "title": "4.3  SIMD指令集多媒体扩展",
+          "pdf_page": 226,
+          "depth": 1
+        },
+        {
+          "title": "4.3.1  多媒体SIMD体系结构编程",
+          "pdf_page": 229,
+          "depth": 2
+        },
+        {
+          "title": "4.3.2  Roofline可视性能模型",
+          "pdf_page": 229,
+          "depth": 2
+        },
+        {
+          "title": "4.4  图形处理器",
+          "pdf_page": 231,
+          "depth": 1
+        },
+        {
+          "title": "4.4.1  GPU编程",
+          "pdf_page": 231,
+          "depth": 2
+        },
+        {
+          "title": "4.4.2  NVIDIA GPU计算结构",
+          "pdf_page": 233,
+          "depth": 2
+        },
+        {
+          "title": "4.4.3  NVIDA GPU指令集体系结构",
+          "pdf_page": 239,
+          "depth": 2
+        },
+        {
+          "title": "4.4.4  GPU中的条件分支",
+          "pdf_page": 241,
+          "depth": 2
+        },
+        {
+          "title": "4.4.5  NVIDIA GPU存储器结构",
+          "pdf_page": 243,
+          "depth": 2
+        },
+        {
+          "title": "4.4.6  Fermi GPU体系结构中的创新",
+          "pdf_page": 245,
+          "depth": 2
+        },
+        {
+          "title": "4.4.7  向量体系结构与GPU的相似与不同",
+          "pdf_page": 247,
+          "depth": 2
+        },
+        {
+          "title": "4.4.8  多媒体SIMD计算机与GPU之间的相似与不同",
+          "pdf_page": 250,
+          "depth": 2
+        },
+        {
+          "title": "4.4.9  小结",
+          "pdf_page": 250,
+          "depth": 2
+        },
+        {
+          "title": "4.5  检测与增强循环强并行",
+          "pdf_page": 252,
+          "depth": 1
+        },
+        {
+          "title": "4.5.1  查找相关",
+          "pdf_page": 255,
+          "depth": 2
+        },
+        {
+          "title": "4.5.2  消除相关计算",
+          "pdf_page": 257,
+          "depth": 2
+        },
+        {
+          "title": "4.6  交叉问题",
+          "pdf_page": 257,
+          "depth": 1
+        },
+        {
+          "title": "4.6.1  能耗与DLP：慢而宽与快而窄",
+          "pdf_page": 257,
+          "depth": 2
+        },
+        {
+          "title": "4.6.2  分组存储器和图形存储器",
+          "pdf_page": 258,
+          "depth": 2
+        },
+        {
+          "title": "4.6.3  步幅访问和TLB缺失",
+          "pdf_page": 258,
+          "depth": 2
+        },
+        {
+          "title": "4.7  融会贯通：移动与服务器GPU、Tesla与Core i7",
+          "pdf_page": 258,
+          "depth": 1
+        },
+        {
+          "title": "4.8  谬论与易犯错误",
+          "pdf_page": 264,
+          "depth": 1
+        },
+        {
+          "title": "4.9  结语",
+          "pdf_page": 265,
+          "depth": 1
+        },
+        {
+          "title": "4.10  历史回顾与参考文献",
+          "pdf_page": 267,
+          "depth": 1
+        },
+        {
+          "title": "第5章  线程级并行",
+          "pdf_page": 273,
+          "depth": 0
+        },
+        {
+          "title": "5.1  引言",
+          "pdf_page": 274,
+          "depth": 1
+        },
+        {
+          "title": "5.1.1  多处理器体系结构：问题与方法",
+          "pdf_page": 275,
+          "depth": 2
+        },
+        {
+          "title": "5.1.2  并行处理的挑战",
+          "pdf_page": 277,
+          "depth": 2
+        },
+        {
+          "title": "5.2  集中式共享存储器体系结构",
+          "pdf_page": 279,
+          "depth": 1
+        },
+        {
+          "title": "5.2.1  什么是多处理器缓存一致性",
+          "pdf_page": 280,
+          "depth": 2
+        },
+        {
+          "title": "5.2.2  一致性的基本实现方案",
+          "pdf_page": 281,
+          "depth": 2
+        },
+        {
+          "title": "5.2.3  监听一致性协议",
+          "pdf_page": 282,
+          "depth": 2
+        },
+        {
+          "title": "5.2.4  基本实现技术",
+          "pdf_page": 282,
+          "depth": 2
+        },
+        {
+          "title": "5.2.5  示例协议",
+          "pdf_page": 284,
+          "depth": 2
+        },
+        {
+          "title": "5.2.6  基本一致性协议的扩展",
+          "pdf_page": 287,
+          "depth": 2
+        },
+        {
+          "title": "5.2.7  对称共享存储器多处理器与监听协议的局限性",
+          "pdf_page": 288,
+          "depth": 2
+        },
+        {
+          "title": "5.2.8  实施监听缓存一致性",
+          "pdf_page": 289,
+          "depth": 2
+        },
+        {
+          "title": "5.3  对称共享存储器多处理器的性能",
+          "pdf_page": 290,
+          "depth": 1
+        },
+        {
+          "title": "5.3.1  商业工作负载",
+          "pdf_page": 291,
+          "depth": 2
+        },
+        {
+          "title": "5.3.2  商业工作负载的性能测量",
+          "pdf_page": 292,
+          "depth": 2
+        },
+        {
+          "title": "5.3.3  多重编程和操作系统工作负载",
+          "pdf_page": 296,
+          "depth": 2
+        },
+        {
+          "title": "5.3.4  多重编程和操作系统工作负载的性能",
+          "pdf_page": 297,
+          "depth": 2
+        },
+        {
+          "title": "5.4  分布式共享存储器和目录式一致性",
+          "pdf_page": 299,
+          "depth": 1
+        },
+        {
+          "title": "5.4.1  目录式缓存一致性协议：基础知识",
+          "pdf_page": 300,
+          "depth": 2
+        },
+        {
+          "title": "5.4.2  目录式协议举例",
+          "pdf_page": 302,
+          "depth": 2
+        },
+        {
+          "title": "5.5  同步：基础知识",
+          "pdf_page": 305,
+          "depth": 1
+        },
+        {
+          "title": "5.5.1  基本硬件原语",
+          "pdf_page": 305,
+          "depth": 2
+        },
+        {
+          "title": "5.5.2  使用一致性实现锁",
+          "pdf_page": 306,
+          "depth": 2
+        },
+        {
+          "title": "5.6  存储器连贯性模型：简介",
+          "pdf_page": 308,
+          "depth": 1
+        },
+        {
+          "title": "5.6.1  程序员的观点",
+          "pdf_page": 309,
+          "depth": 2
+        },
+        {
+          "title": "5.6.2  宽松连贯性模型：基础知识",
+          "pdf_page": 310,
+          "depth": 2
+        },
+        {
+          "title": "5.6.3  关于连贯性模型的最后说明",
+          "pdf_page": 310,
+          "depth": 2
+        },
+        {
+          "title": "5.7  交叉问题",
+          "pdf_page": 311,
+          "depth": 1
+        },
+        {
+          "title": "5.7.1  编译器优化与连贯性模型",
+          "pdf_page": 311,
+          "depth": 2
+        },
+        {
+          "title": "5.7.2  利用推测来隐藏严格连贯性模型中的延迟",
+          "pdf_page": 311,
+          "depth": 2
+        },
+        {
+          "title": "5.7.3  包含性及其实现",
+          "pdf_page": 312,
+          "depth": 2
+        },
+        {
+          "title": "5.7.4  利用多重处理和多线程的性能增益",
+          "pdf_page": 312,
+          "depth": 2
+        },
+        {
+          "title": "5.8  融会贯通：多核处理器及其性能",
+          "pdf_page": 314,
+          "depth": 1
+        },
+        {
+          "title": "5.9  谬论与易犯错误",
+          "pdf_page": 318,
+          "depth": 1
+        },
+        {
+          "title": "5.10  结语",
+          "pdf_page": 321,
+          "depth": 1
+        },
+        {
+          "title": "5.11  历史回顾与参考文献",
+          "pdf_page": 323,
+          "depth": 1
+        },
+        {
+          "title": "第6章  以仓库级计算机开发请求级、数据级并行",
+          "pdf_page": 336,
+          "depth": 0
+        },
+        {
+          "title": "6.1  引言",
+          "pdf_page": 337,
+          "depth": 1
+        },
+        {
+          "title": "6.2  仓库级计算机的编程模型与工作负载",
+          "pdf_page": 340,
+          "depth": 1
+        },
+        {
+          "title": "6.3  仓库级计算机的计算机体系结构",
+          "pdf_page": 344,
+          "depth": 1
+        },
+        {
+          "title": "6.3.1  存储",
+          "pdf_page": 345,
+          "depth": 2
+        },
+        {
+          "title": "6.3.2  阵列交换机",
+          "pdf_page": 345,
+          "depth": 2
+        },
+        {
+          "title": "6.3.3  WSC存储器层次结构",
+          "pdf_page": 346,
+          "depth": 2
+        },
+        {
+          "title": "6.4  仓库级计算机的物理基础设施与成本",
+          "pdf_page": 348,
+          "depth": 1
+        },
+        {
+          "title": "6.4.1  测量WSC的效率",
+          "pdf_page": 351,
+          "depth": 2
+        },
+        {
+          "title": "6.4.2  WSC的成本",
+          "pdf_page": 352,
+          "depth": 2
+        },
+        {
+          "title": "6.5  云计算：公用计算的回报",
+          "pdf_page": 355,
+          "depth": 1
+        },
+        {
+          "title": "6.6  交叉问题",
+          "pdf_page": 359,
+          "depth": 1
+        },
+        {
+          "title": "6.6.1  成为瓶颈的WSC网络",
+          "pdf_page": 359,
+          "depth": 2
+        },
+        {
+          "title": "6.6.2  在服务器内部高效利用能量",
+          "pdf_page": 360,
+          "depth": 2
+        },
+        {
+          "title": "6.7  融会贯通：Google仓库级计算机",
+          "pdf_page": 361,
+          "depth": 1
+        },
+        {
+          "title": "6.7.1  集装箱",
+          "pdf_page": 361,
+          "depth": 2
+        },
+        {
+          "title": "6.7.2  Google WSC中的冷却与供电",
+          "pdf_page": 363,
+          "depth": 2
+        },
+        {
+          "title": "6.7.3  Google WSC中的服务器",
+          "pdf_page": 365,
+          "depth": 2
+        },
+        {
+          "title": "6.7.4  Google WSC中的联网",
+          "pdf_page": 365,
+          "depth": 2
+        },
+        {
+          "title": "6.7.5  Google WSC的监控与修复",
+          "pdf_page": 366,
+          "depth": 2
+        },
+        {
+          "title": "6.7.6  小结",
+          "pdf_page": 366,
+          "depth": 2
+        },
+        {
+          "title": "6.8  谬论与易犯错误",
+          "pdf_page": 367,
+          "depth": 1
+        },
+        {
+          "title": "6.9  结语",
+          "pdf_page": 370,
+          "depth": 1
+        },
+        {
+          "title": "6.10  历史回顾与参考文献",
+          "pdf_page": 371,
+          "depth": 1
+        },
+        {
+          "title": "附录A  指令集基本原理",
+          "pdf_page": 382,
+          "depth": 0
+        },
+        {
+          "title": "A.1  引言",
+          "pdf_page": 383,
+          "depth": 1
+        },
+        {
+          "title": "A.2  指令集体系结构的分类",
+          "pdf_page": 383,
+          "depth": 1
+        },
+        {
+          "title": "A.3  存储器寻址",
+          "pdf_page": 386,
+          "depth": 1
+        },
+        {
+          "title": "A.4  操作数的类型与大小",
+          "pdf_page": 391,
+          "depth": 1
+        },
+        {
+          "title": "A.5  指令集中的操作",
+          "pdf_page": 392,
+          "depth": 1
+        },
+        {
+          "title": "A.6  控制流指令",
+          "pdf_page": 393,
+          "depth": 1
+        },
+        {
+          "title": "A.7  指令集编码",
+          "pdf_page": 397,
+          "depth": 1
+        },
+        {
+          "title": "A.8  交叉问题：编译器的角色",
+          "pdf_page": 399,
+          "depth": 1
+        },
+        {
+          "title": "A.9  融会贯通：MIPS体系结构",
+          "pdf_page": 405,
+          "depth": 1
+        },
+        {
+          "title": "A.10  谬论和易犯错误",
+          "pdf_page": 413,
+          "depth": 1
+        },
+        {
+          "title": "A.11  结语",
+          "pdf_page": 416,
+          "depth": 1
+        },
+        {
+          "title": "A.12  历史回顾与参考文献",
+          "pdf_page": 417,
+          "depth": 1
+        },
+        {
+          "title": "附录B  存储器层次结构回顾",
+          "pdf_page": 422,
+          "depth": 0
+        },
+        {
+          "title": "B.1  引言",
+          "pdf_page": 423,
+          "depth": 1
+        },
+        {
+          "title": "B.2  缓存性能",
+          "pdf_page": 433,
+          "depth": 1
+        },
+        {
+          "title": "B.3  6种基本的缓存优化",
+          "pdf_page": 438,
+          "depth": 1
+        },
+        {
+          "title": "B.4  虚拟存储器",
+          "pdf_page": 452,
+          "depth": 1
+        },
+        {
+          "title": "B.5  虚拟存储器的保护与示例",
+          "pdf_page": 458,
+          "depth": 1
+        },
+        {
+          "title": "B.6  谬论与易犯错误",
+          "pdf_page": 464,
+          "depth": 1
+        },
+        {
+          "title": "B.7  结语",
+          "pdf_page": 465,
+          "depth": 1
+        },
+        {
+          "title": "B.8  历史回顾与参考文献",
+          "pdf_page": 466,
+          "depth": 1
+        },
+        {
+          "title": "附录C  流水线：基础与中级概念",
+          "pdf_page": 471,
+          "depth": 0
+        },
+        {
+          "title": "C.1  引言",
+          "pdf_page": 472,
+          "depth": 1
+        },
+        {
+          "title": "C.2  流水化的主要阻碍——流水线冒险",
+          "pdf_page": 478,
+          "depth": 1
+        },
+        {
+          "title": "C.3  如何实现流水化",
+          "pdf_page": 493,
+          "depth": 1
+        },
+        {
+          "title": "C.4  妨碍流水线实现的难题",
+          "pdf_page": 502,
+          "depth": 1
+        },
+        {
+          "title": "C.5  扩展MIPS流水线，以处理多周期操作",
+          "pdf_page": 507,
+          "depth": 1
+        },
+        {
+          "title": "C.6  融会贯通：MIPS R4000流水线",
+          "pdf_page": 515,
+          "depth": 1
+        },
+        {
+          "title": "C.7  交叉问题",
+          "pdf_page": 521,
+          "depth": 1
+        },
+        {
+          "title": "C.8  谬论与易犯错误",
+          "pdf_page": 528,
+          "depth": 1
+        },
+        {
+          "title": "C.9  结语",
+          "pdf_page": 529,
+          "depth": 1
+        },
+        {
+          "title": "C.10  历史回顾与参考文献",
+          "pdf_page": 529,
+          "depth": 1
+        },
+        {
+          "title": "参考文献",
+          "pdf_page": 535,
+          "depth": 0
+        },
+        {
+          "title": "索引",
+          "pdf_page": 560,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "filename": "高性能并行计算.pdf",
+      "bytes": 1111309,
+      "pages": 130,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 143,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 1539,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 33,
+          "characters": 1151,
+          "quality": "suspect_encoding_render_to_verify"
+        },
+        {
+          "pdf_page": 66,
+          "characters": 385,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 98,
+          "characters": 1242,
+          "quality": "suspect_encoding_render_to_verify"
+        },
+        {
+          "pdf_page": 130,
+          "characters": 392,
+          "quality": "suspect_encoding_render_to_verify"
+        }
+      ],
+      "outline": []
+    },
+    {
+      "filename": "高性能科学与工程计算.pdf",
+      "bytes": 67352977,
+      "pages": 257,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 65,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 129,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 193,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        },
+        {
+          "pdf_page": 257,
+          "characters": 0,
+          "quality": "little_or_no_text_render_to_verify"
+        }
+      ],
+      "outline": [
+        {
+          "title": "封面",
+          "pdf_page": 1,
+          "depth": 0
+        },
+        {
+          "title": "书名",
+          "pdf_page": 3,
+          "depth": 0
+        },
+        {
+          "title": "版权",
+          "pdf_page": 4,
+          "depth": 0
+        },
+        {
+          "title": "前言",
+          "pdf_page": 5,
+          "depth": 0
+        },
+        {
+          "title": "目录",
+          "pdf_page": 16,
+          "depth": 0
+        },
+        {
+          "title": "第1章  当代处理器",
+          "pdf_page": 19,
+          "depth": 0
+        },
+        {
+          "title": "1.1  存储程序的计算机体系结构",
+          "pdf_page": 19,
+          "depth": 1
+        },
+        {
+          "title": "1.2  基于高速缓存的通用微处理器体系结构",
+          "pdf_page": 20,
+          "depth": 1
+        },
+        {
+          "title": "1.2.1  性能指标和基准测试",
+          "pdf_page": 20,
+          "depth": 1
+        },
+        {
+          "title": "1.2.2  晶体管：摩尔定律",
+          "pdf_page": 23,
+          "depth": 1
+        },
+        {
+          "title": "1.2.3  流水线",
+          "pdf_page": 24,
+          "depth": 1
+        },
+        {
+          "title": "1.2.4  超标量",
+          "pdf_page": 28,
+          "depth": 1
+        },
+        {
+          "title": "1.2.5  SIMD",
+          "pdf_page": 28,
+          "depth": 1
+        },
+        {
+          "title": "1.3  存储层次",
+          "pdf_page": 29,
+          "depth": 1
+        },
+        {
+          "title": "1.3.1  高速缓存",
+          "pdf_page": 29,
+          "depth": 1
+        },
+        {
+          "title": "1.3.2  高速缓存映射",
+          "pdf_page": 31,
+          "depth": 1
+        },
+        {
+          "title": "1.3.3  预取",
+          "pdf_page": 33,
+          "depth": 1
+        },
+        {
+          "title": "1.4  多核处理器",
+          "pdf_page": 35,
+          "depth": 1
+        },
+        {
+          "title": "1.5  多线程处理器",
+          "pdf_page": 37,
+          "depth": 1
+        },
+        {
+          "title": "1.6  向量处理器",
+          "pdf_page": 38,
+          "depth": 1
+        },
+        {
+          "title": "1.6.1  设计原理",
+          "pdf_page": 39,
+          "depth": 1
+        },
+        {
+          "title": "1.6.2  最高性能估计",
+          "pdf_page": 40,
+          "depth": 1
+        },
+        {
+          "title": "1.6.3  程序设计",
+          "pdf_page": 41,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 43,
+          "depth": 0
+        },
+        {
+          "title": "第2章  串行代码基本优化技术",
+          "pdf_page": 44,
+          "depth": 0
+        },
+        {
+          "title": "2.1  标量剖析",
+          "pdf_page": 44,
+          "depth": 1
+        },
+        {
+          "title": "2.1.1  基于函数和代码行的程序剖析",
+          "pdf_page": 44,
+          "depth": 1
+        },
+        {
+          "title": "2.1.2  硬件性能计数器",
+          "pdf_page": 47,
+          "depth": 1
+        },
+        {
+          "title": "2.1.3  手工代码插入",
+          "pdf_page": 50,
+          "depth": 1
+        },
+        {
+          "title": "2.2  优化常识",
+          "pdf_page": 50,
+          "depth": 1
+        },
+        {
+          "title": "2.2.1  少做工作",
+          "pdf_page": 50,
+          "depth": 1
+        },
+        {
+          "title": "2.2.2  避免耗时运算",
+          "pdf_page": 50,
+          "depth": 1
+        },
+        {
+          "title": "2.2.3  缩减工作集",
+          "pdf_page": 51,
+          "depth": 1
+        },
+        {
+          "title": "2.3  小方法，大改进",
+          "pdf_page": 51,
+          "depth": 1
+        },
+        {
+          "title": "2.3.1  消除常用子表达式",
+          "pdf_page": 51,
+          "depth": 1
+        },
+        {
+          "title": "2.3.2  避免分支",
+          "pdf_page": 52,
+          "depth": 1
+        },
+        {
+          "title": "2.3.3  使用SIMD指令集",
+          "pdf_page": 52,
+          "depth": 1
+        },
+        {
+          "title": "2.4  编译器作用",
+          "pdf_page": 54,
+          "depth": 1
+        },
+        {
+          "title": "2.4.1  通用优化选项",
+          "pdf_page": 55,
+          "depth": 1
+        },
+        {
+          "title": "2.4.2  内联",
+          "pdf_page": 55,
+          "depth": 1
+        },
+        {
+          "title": "2.4.3  别名",
+          "pdf_page": 55,
+          "depth": 1
+        },
+        {
+          "title": "2.4.4  计算准确性",
+          "pdf_page": 56,
+          "depth": 1
+        },
+        {
+          "title": "2.4.5  寄存器优化",
+          "pdf_page": 57,
+          "depth": 1
+        },
+        {
+          "title": "2.4.6  利用编译日志",
+          "pdf_page": 57,
+          "depth": 1
+        },
+        {
+          "title": "2.5  C＋＋优化",
+          "pdf_page": 58,
+          "depth": 1
+        },
+        {
+          "title": "2.5.1  临时变量",
+          "pdf_page": 58,
+          "depth": 1
+        },
+        {
+          "title": "2.5.2  动态内存管理",
+          "pdf_page": 60,
+          "depth": 1
+        },
+        {
+          "title": "2.5.3  循环与迭代器",
+          "pdf_page": 61,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 61,
+          "depth": 0
+        },
+        {
+          "title": "第3章  数据访存优化",
+          "pdf_page": 63,
+          "depth": 0
+        },
+        {
+          "title": "3.1  平衡分析与lightspeed评估",
+          "pdf_page": 63,
+          "depth": 1
+        },
+        {
+          "title": "3.1.1  基于带宽的性能建模",
+          "pdf_page": 63,
+          "depth": 1
+        },
+        {
+          "title": "3.1.2  STREAM基准测试",
+          "pdf_page": 65,
+          "depth": 1
+        },
+        {
+          "title": "3.2  存储顺序",
+          "pdf_page": 67,
+          "depth": 1
+        },
+        {
+          "title": "3.3  案例分析：Jacobi算法",
+          "pdf_page": 68,
+          "depth": 1
+        },
+        {
+          "title": "3.4  案例分析：稠密矩阵转置",
+          "pdf_page": 71,
+          "depth": 1
+        },
+        {
+          "title": "3.5  算法分类和访存优化",
+          "pdf_page": 74,
+          "depth": 1
+        },
+        {
+          "title": "3.5.1  O(N)/O(N)",
+          "pdf_page": 74,
+          "depth": 1
+        },
+        {
+          "title": "3.5.2  O(N2)/O(N2)",
+          "pdf_page": 75,
+          "depth": 1
+        },
+        {
+          "title": "3.5.3  O(N3)/O(N2)",
+          "pdf_page": 78,
+          "depth": 1
+        },
+        {
+          "title": "3.6  案例分析：稀疏矩阵向量乘",
+          "pdf_page": 79,
+          "depth": 1
+        },
+        {
+          "title": "3.6.1  稀疏矩阵的存储机制",
+          "pdf_page": 80,
+          "depth": 1
+        },
+        {
+          "title": "3.6.2  JDS sMVM优化",
+          "pdf_page": 82,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 84,
+          "depth": 0
+        },
+        {
+          "title": "第4章  并行计算机",
+          "pdf_page": 86,
+          "depth": 0
+        },
+        {
+          "title": "4.1  并行计算模式分类",
+          "pdf_page": 87,
+          "depth": 1
+        },
+        {
+          "title": "4.2  共享存储计算机",
+          "pdf_page": 87,
+          "depth": 1
+        },
+        {
+          "title": "4.2.1  cache一致性",
+          "pdf_page": 87,
+          "depth": 1
+        },
+        {
+          "title": "4.2.2  UMA",
+          "pdf_page": 89,
+          "depth": 1
+        },
+        {
+          "title": "4.2.3  ccNUMA",
+          "pdf_page": 89,
+          "depth": 1
+        },
+        {
+          "title": "4.3  分布式存储计算机",
+          "pdf_page": 91,
+          "depth": 1
+        },
+        {
+          "title": "4.4  混合型系统",
+          "pdf_page": 92,
+          "depth": 1
+        },
+        {
+          "title": "4.5  网络",
+          "pdf_page": 93,
+          "depth": 1
+        },
+        {
+          "title": "4.5.1  网络的基本性能特征",
+          "pdf_page": 93,
+          "depth": 1
+        },
+        {
+          "title": "4.5.2  总线",
+          "pdf_page": 96,
+          "depth": 1
+        },
+        {
+          "title": "4.5.3  交换网络和胖树网络",
+          "pdf_page": 97,
+          "depth": 1
+        },
+        {
+          "title": "4.5.4  Mesh网络",
+          "pdf_page": 99,
+          "depth": 1
+        },
+        {
+          "title": "4.5.5  混合网络",
+          "pdf_page": 100,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 100,
+          "depth": 0
+        },
+        {
+          "title": "第5章  并行性基础",
+          "pdf_page": 101,
+          "depth": 0
+        },
+        {
+          "title": "5.1  为什么并行化",
+          "pdf_page": 101,
+          "depth": 1
+        },
+        {
+          "title": "5.2  并行性",
+          "pdf_page": 101,
+          "depth": 1
+        },
+        {
+          "title": "5.2.1  数据并行性",
+          "pdf_page": 102,
+          "depth": 1
+        },
+        {
+          "title": "5.2.2  功能并行性",
+          "pdf_page": 104,
+          "depth": 1
+        },
+        {
+          "title": "5.3  并行扩展性",
+          "pdf_page": 105,
+          "depth": 1
+        },
+        {
+          "title": "5.3.1  限制并行执行的因素",
+          "pdf_page": 105,
+          "depth": 1
+        },
+        {
+          "title": "5.3.2  可扩展性指标",
+          "pdf_page": 106,
+          "depth": 1
+        },
+        {
+          "title": "5.3.3  简单可扩展性定律",
+          "pdf_page": 107,
+          "depth": 1
+        },
+        {
+          "title": "5.3.4  并行效率",
+          "pdf_page": 108,
+          "depth": 1
+        },
+        {
+          "title": "5.3.5  串行性能与强可扩展性",
+          "pdf_page": 109,
+          "depth": 1
+        },
+        {
+          "title": "5.3.6  改进的性能模型",
+          "pdf_page": 110,
+          "depth": 1
+        },
+        {
+          "title": "5.3.7  选择正确的扩展性基准",
+          "pdf_page": 112,
+          "depth": 1
+        },
+        {
+          "title": "5.3.8  案例分析：低速处理器计算机能否变得更快",
+          "pdf_page": 113,
+          "depth": 1
+        },
+        {
+          "title": "5.3.9  负载不均衡",
+          "pdf_page": 116,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 119,
+          "depth": 0
+        },
+        {
+          "title": "第6章  使用OpenMP进行共享存储并行编程",
+          "pdf_page": 121,
+          "depth": 0
+        },
+        {
+          "title": "6.1  OpenMP简介",
+          "pdf_page": 121,
+          "depth": 1
+        },
+        {
+          "title": "6.1.1  并行执行",
+          "pdf_page": 121,
+          "depth": 1
+        },
+        {
+          "title": "6.1.2  数据作用域",
+          "pdf_page": 123,
+          "depth": 1
+        },
+        {
+          "title": "6.1.3  循环的OpenMP工作共享",
+          "pdf_page": 124,
+          "depth": 1
+        },
+        {
+          "title": "6.1.4  同步",
+          "pdf_page": 125,
+          "depth": 1
+        },
+        {
+          "title": "6.1.5  归约",
+          "pdf_page": 126,
+          "depth": 1
+        },
+        {
+          "title": "6.1.6  循环调度",
+          "pdf_page": 127,
+          "depth": 1
+        },
+        {
+          "title": "6.1.7  任务",
+          "pdf_page": 128,
+          "depth": 1
+        },
+        {
+          "title": "6.1.8  其他方面",
+          "pdf_page": 129,
+          "depth": 1
+        },
+        {
+          "title": "6.2  案例分析：OpenMP并行实现Jacobi算法",
+          "pdf_page": 130,
+          "depth": 1
+        },
+        {
+          "title": "6.3  高级OpenMP：波前并行化",
+          "pdf_page": 132,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 134,
+          "depth": 0
+        },
+        {
+          "title": "第7章  高效OpenMP编程",
+          "pdf_page": 137,
+          "depth": 0
+        },
+        {
+          "title": "7.1  OpenMP程序性能分析",
+          "pdf_page": 137,
+          "depth": 1
+        },
+        {
+          "title": "7.2  性能缺陷",
+          "pdf_page": 138,
+          "depth": 1
+        },
+        {
+          "title": "7.2.1  减轻Open MP共享区开销",
+          "pdf_page": 139,
+          "depth": 1
+        },
+        {
+          "title": "7.2.2  决定短循环的OpenMP开销",
+          "pdf_page": 144,
+          "depth": 1
+        },
+        {
+          "title": "7.2.3  串行化",
+          "pdf_page": 146,
+          "depth": 1
+        },
+        {
+          "title": "7.2.4  伪共享",
+          "pdf_page": 147,
+          "depth": 1
+        },
+        {
+          "title": "7.3  案例分析：并行稀疏矩阵向量乘",
+          "pdf_page": 148,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 151,
+          "depth": 0
+        },
+        {
+          "title": "第8章  ccNUMA体系结构的局部性优化",
+          "pdf_page": 152,
+          "depth": 0
+        },
+        {
+          "title": "8.1  ccNUMA的局部访问",
+          "pdf_page": 152,
+          "depth": 1
+        },
+        {
+          "title": "8.1.1  首次访问方式分配页面",
+          "pdf_page": 153,
+          "depth": 1
+        },
+        {
+          "title": "8.1.2  通过其他方式的局部性访问",
+          "pdf_page": 155,
+          "depth": 1
+        },
+        {
+          "title": "8.2  案例分析：稀疏MVM的ccNUMA优化",
+          "pdf_page": 156,
+          "depth": 1
+        },
+        {
+          "title": "8.3  页面布局缺陷",
+          "pdf_page": 157,
+          "depth": 1
+        },
+        {
+          "title": "8.3.1  非NUMA友好的OpenMP调度",
+          "pdf_page": 157,
+          "depth": 1
+        },
+        {
+          "title": "8.3.2  文件系统高速缓存",
+          "pdf_page": 158,
+          "depth": 1
+        },
+        {
+          "title": "8.4  C＋＋中的ccNUMA问题",
+          "pdf_page": 160,
+          "depth": 1
+        },
+        {
+          "title": "8.4.1  对象数组",
+          "pdf_page": 160,
+          "depth": 1
+        },
+        {
+          "title": "8.4.2  标准模板库",
+          "pdf_page": 162,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 164,
+          "depth": 0
+        },
+        {
+          "title": "第9章  使用MPI进行分布式存储并行内存编程",
+          "pdf_page": 165,
+          "depth": 0
+        },
+        {
+          "title": "9.1  消息传递",
+          "pdf_page": 165,
+          "depth": 1
+        },
+        {
+          "title": "9.2  MPI简介",
+          "pdf_page": 166,
+          "depth": 1
+        },
+        {
+          "title": "9.2.1  一个简单例子",
+          "pdf_page": 166,
+          "depth": 1
+        },
+        {
+          "title": "9.2.2  消息和点对点通信",
+          "pdf_page": 168,
+          "depth": 1
+        },
+        {
+          "title": "9.2.3  集合通信",
+          "pdf_page": 172,
+          "depth": 1
+        },
+        {
+          "title": "9.2.4  非阻塞点对点通信",
+          "pdf_page": 175,
+          "depth": 1
+        },
+        {
+          "title": "9.2.5  虚拟拓扑",
+          "pdf_page": 178,
+          "depth": 1
+        },
+        {
+          "title": "9.3  实例：Jacobi解法器的MPI并行",
+          "pdf_page": 180,
+          "depth": 1
+        },
+        {
+          "title": "9.3.1  MPI实现",
+          "pdf_page": 180,
+          "depth": 1
+        },
+        {
+          "title": "9.3.2  性能特征",
+          "pdf_page": 185,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 188,
+          "depth": 0
+        },
+        {
+          "title": "第10章  高效MPI编程",
+          "pdf_page": 189,
+          "depth": 0
+        },
+        {
+          "title": "10.1  MPI性能工具",
+          "pdf_page": 189,
+          "depth": 1
+        },
+        {
+          "title": "10.2  通信参数",
+          "pdf_page": 192,
+          "depth": 1
+        },
+        {
+          "title": "10.3  同步、串行化和竞争",
+          "pdf_page": 192,
+          "depth": 1
+        },
+        {
+          "title": "10.3.1  隐式串行化和同步",
+          "pdf_page": 192,
+          "depth": 1
+        },
+        {
+          "title": "10.3.2  竞争",
+          "pdf_page": 194,
+          "depth": 1
+        },
+        {
+          "title": "10.4  降低通信开销",
+          "pdf_page": 195,
+          "depth": 1
+        },
+        {
+          "title": "10.4.1  最优化区域分解",
+          "pdf_page": 195,
+          "depth": 1
+        },
+        {
+          "title": "10.4.2  聚合消息",
+          "pdf_page": 198,
+          "depth": 1
+        },
+        {
+          "title": "10.4.3  非阻塞与异步通信",
+          "pdf_page": 199,
+          "depth": 1
+        },
+        {
+          "title": "10.4.4  集合通信",
+          "pdf_page": 201,
+          "depth": 1
+        },
+        {
+          "title": "10.5  理解节点内点对点通信",
+          "pdf_page": 202,
+          "depth": 1
+        },
+        {
+          "title": "习题",
+          "pdf_page": 207,
+          "depth": 0
+        },
+        {
+          "title": "第11章  MPI与OpenMP混合编程",
+          "pdf_page": 208,
+          "depth": 0
+        },
+        {
+          "title": "11.1  基本MPI/OpenMP混合编程模型",
+          "pdf_page": 208,
+          "depth": 1
+        },
+        {
+          "title": "11.1.1  向量模式实现",
+          "pdf_page": 209,
+          "depth": 1
+        },
+        {
+          "title": "11.1.2  任务模式实现",
+          "pdf_page": 209,
+          "depth": 1
+        },
+        {
+          "title": "11.1.3  案例分析：混合Jacobi解法器",
+          "pdf_page": 210,
+          "depth": 1
+        },
+        {
+          "title": "11.2  MPI线程交互分类",
+          "pdf_page": 211,
+          "depth": 1
+        },
+        {
+          "title": "11.3  混合分解及映射",
+          "pdf_page": 213,
+          "depth": 1
+        },
+        {
+          "title": "11.3.1  每个节点一个MPI进程",
+          "pdf_page": 213,
+          "depth": 1
+        },
+        {
+          "title": "11.3.2  每个插槽一个MPI进程",
+          "pdf_page": 214,
+          "depth": 1
+        },
+        {
+          "title": "11.3.3  每个插槽多个MPI进程",
+          "pdf_page": 214,
+          "depth": 1
+        },
+        {
+          "title": "11.4  混合编程的优势和劣势",
+          "pdf_page": 215,
+          "depth": 1
+        },
+        {
+          "title": "11.4.1  改善的收敛速度",
+          "pdf_page": 215,
+          "depth": 1
+        },
+        {
+          "title": "11.4.2  共享高速缓存中的数据重用",
+          "pdf_page": 215,
+          "depth": 1
+        },
+        {
+          "title": "11.4.3  利用额外级别的并行性",
+          "pdf_page": 216,
+          "depth": 1
+        },
+        {
+          "title": "11.4.4  重叠MPI通信和计算",
+          "pdf_page": 216,
+          "depth": 1
+        },
+        {
+          "title": "11.4.5  减少MPI开销",
+          "pdf_page": 216,
+          "depth": 1
+        },
+        {
+          "title": "11.4.6  多级别开销",
+          "pdf_page": 216,
+          "depth": 1
+        },
+        {
+          "title": "11.4.7  向量模式下批量同步通信",
+          "pdf_page": 216,
+          "depth": 1
+        },
+        {
+          "title": "附录A  多核环境中的拓扑和亲缘性",
+          "pdf_page": 217,
+          "depth": 0
+        },
+        {
+          "title": "A.1  拓扑",
+          "pdf_page": 218,
+          "depth": 0
+        },
+        {
+          "title": "A.2  线程和进程分布",
+          "pdf_page": 219,
+          "depth": 0
+        },
+        {
+          "title": "A.2.1  外部亲缘性工具",
+          "pdf_page": 219,
+          "depth": 0
+        },
+        {
+          "title": "A.2.2  程序控制亲缘性",
+          "pdf_page": 221,
+          "depth": 0
+        },
+        {
+          "title": "A.3  非页面首次访问分配策略",
+          "pdf_page": 222,
+          "depth": 0
+        },
+        {
+          "title": "附录B  习题解答",
+          "pdf_page": 224,
+          "depth": 0
+        },
+        {
+          "title": "参考文献",
+          "pdf_page": 239,
+          "depth": 0
+        },
+        {
+          "title": "索引",
+          "pdf_page": 250,
+          "depth": 0
+        }
+      ]
+    },
+    {
+      "filename": "高性能计算知识汇总.pdf",
+      "bytes": 2919652,
+      "pages": 47,
+      "sampled_text_quality": [
+        {
+          "pdf_page": 1,
+          "characters": 122,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 2,
+          "characters": 5085,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 12,
+          "characters": 616,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 24,
+          "characters": 651,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 36,
+          "characters": 1285,
+          "quality": "text_available_unverified"
+        },
+        {
+          "pdf_page": 47,
+          "characters": 246,
+          "quality": "text_available_unverified"
+        }
+      ],
+      "outline": []
+    }
+  ],
+  "root_resolution": "Relative to the skill/repository root; override with --root or CUDA_LLM_BOOKS_ROOT."
+}

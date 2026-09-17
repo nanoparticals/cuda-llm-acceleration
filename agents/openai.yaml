@@ -1,0 +1,4 @@
+interface:
+  display_name: "CUDA 与大模型性能优化"
+  short_description: "以性能证据驱动 CUDA 算子、大模型推理与多卡基础设施加速"
+  default_prompt: "使用 $cuda-llm-acceleration 分析当前工程的性能瓶颈，建立可复现基线，实施优化并验证正确性与端到端收益。"
