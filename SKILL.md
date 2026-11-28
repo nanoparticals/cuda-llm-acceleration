@@ -1,12 +1,14 @@
 ---
 name: cuda-llm-acceleration
-description: "以可复现测量驱动 CUDA/C++、Triton、PyTorch 算子优化，以及大模型推理、训练和多 GPU 基础设施加速。用于 kernel 优化、GPU 性能分析、显存瓶颈、TTFT/TPOT/吞吐优化、编译与融合、NCCL 通信和并行扩展性问题；结合本地高性能计算书籍与匹配版本的官方资料，交付代码、基准和正确性证据。普通模型使用、无性能目标的训练或通用安装问题不必触发。"
+description: "以可复现测量驱动 CUDA/C++、Triton、PyTorch 算子优化，以及大模型推理、训练和多 GPU 基础设施加速。用于 kernel 优化、GPU 性能分析、显存瓶颈、TTFT/TPOT/吞吐优化、编译与融合、NCCL 通信和并行扩展性问题。支持模型内算子耗时归属，以及依据实测 trace、CSV 和日志编写 Word 或 Markdown 测试报告。普通模型使用、无性能目标的训练或通用安装问题不必触发。"
 license: "MIT for original code and documentation; books/ excluded (see NOTICE.md)"
 ---
 
 # CUDA 与大模型性能优化
 
 完成“问题定义 → 测量 → 瓶颈假设 → 最小实验 → 实现 → 验证”的工程闭环。均衡覆盖算子、推理和基础设施，由证据决定优先级。用户要求改代码时推进到可运行改动和验证，不停在技巧清单；要求咨询时给出有条件的建议与验证办法。
+
+用户要求采集或整理结果时，以指定测量或测试文档为交付。已有数据的报告直接从原始记录编写，优化实验按用户目标启动。
 
 ## 接手任务
 
@@ -24,11 +26,13 @@ license: "MIT for original code and documentation; books/ excluded (see NOTICE.m
 
 ## 按问题加载参考
 
-不要每次加载全部参考。测量任务先读第一项，再读相关分支。
+按当前任务选读对应指南。
 
 | 问题 | 参考 |
 |---|---|
 | 基线、计时、Roofline、误差、收益可信度 | [测量与验收](references/measurement.md) |
+| 模型内 profiling、CUDA 事件归属、昇腾算子热点分析 | [从设备耗时定位算子](references/operator-profiling.md) |
+| 用 trace、CSV 或日志整理测试文档，生成 Word 或 Markdown | [用实测结果编写测试报告](references/test-reports.md) |
 | CUDA/Triton 内核、GEMM、归约、融合、编译 | [算子优化](references/kernels.md) |
 | prefill/decode、KV cache、调度、量化 | [推理优化](references/inference.md) |
 | NCCL、多卡/多机、训练、数据管线、NUMA | [基础设施优化](references/infrastructure.md) |
@@ -57,10 +61,11 @@ license: "MIT for original code and documentation; books/ excluded (see NOTICE.m
 
 脚本路径相对此技能目录；项目产物写入目标工程，不污染技能目录。
 
+- `scripts/write_test_report.py report.json --output report.docx` 将实测 CSV 与测试设置排成可编辑的 Word 表格，扩展名 `.md` 输出 Markdown。报告正文写结果、测试条件与统计口径。
 - `scripts/probe_environment.py`：标准库实现只读探测，可选 `--torch`。
 - `scripts/library.py`：PDF 清单、书签/正文搜索、指定页文本/PNG。读 PDF 依赖 `pypdf`，渲染依赖 `pypdfium2` 和 Pillow；默认读取本技能的 `books/`，可用 `--root` 或 `CUDA_LLM_BOOKS_ROOT` 覆盖。不自动联网、OCR 或上传书籍。
 - `scripts/compare_benchmarks.py baseline.json candidate.json --output comparison.json`：检查同一测试契约、case 集与正确性状态，报告中位数、IQR、speedup；格式和局限见[测量与验收](references/measurement.md)。不运行 GPU，不代替 SLO/质量验收。
 
-交付最少但充分的证据：改动与原因、适用范围、复现命令、正确性、baseline/candidate、端到端影响及未验证项。实际优化交付代码/配置与 benchmark；诊断交付根因或候选假设与区分实验。没有收益也如实报告。
+优化交付说明改动原因、测试工况、复现命令、正确性和对照结果。实际优化交付代码/配置与 benchmark；诊断交付根因或候选假设与区分实验。没有收益也如实报告。
 
-结果表注明硬件/版本、负载、计时口径、样本量、单位、误差及显存口径。引用书籍时标出文件和 1-based PDF 页码，书内页码另列。
+整理测试报告时，直接陈述测量结果，把硬件与版本、负载、采样次数、单位与计时口径放在测试设置或对应表格旁。对精度和显存测量写明各自的指标定义。引用书籍时标出文件和 1-based PDF 页码，书内页码另列。

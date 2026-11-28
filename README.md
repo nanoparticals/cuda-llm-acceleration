@@ -15,8 +15,9 @@ navigation, and reproducible benchmark comparison helpers.
 | 推理 | prefill/decode、KV cache、continuous batching、量化、TTFT/TPOT/ITL、SLO goodput |
 | Infra | NCCL、多卡/多机、DDP/FSDP/ZeRO、数据管线、NUMA、通信重叠与扩展性 |
 | 验证 | 正确计时、冷/热分离、误差/边界检查、同条件基准、显存和端到端结果 |
+| 算子测量与报告 | 模型内设备事件归属、华为昇腾算子分析方法和 CUDA 实现、由已有测量生成 Word / Markdown 测试报告 |
 
-技能入口：[SKILL.md](SKILL.md)。六份专题指南位于 [references/](references/)。
+技能入口：[SKILL.md](SKILL.md)。专题指南位于 [references/](references/)。
 辅助脚本不需要 GPU；实际优化和性能结论仍需在目标硬件与工程上验证。
 
 ## 安装
@@ -61,9 +62,18 @@ bf16 精度和非连续输入，并与现有实现做同条件对比。
 先区分排队、prefill 干扰、KV 访存、CPU 调度和多卡通信。
 ```
 
+把已有 trace 和 CSV 整理成测试报告时可以这样调用。
+
+```text
+使用 $cuda-llm-acceleration 将本次测量整理成 Word 报告，按累计设备耗时列出算子，
+说明热点输入形状、调用次数、测试设置和计时口径。
+```
+
+报告说明文件和命令见[测试报告指南](references/test-reports.md)。华为原文与 CUDA 采集方法见[算子性能分析指南](references/operator-profiling.md)。
+
 ## 辅助脚本
 
-Python 3.10+。环境探测与基准比较只依赖标准库；读取/渲染 PDF 时安装：
+使用 Python 3.10+。环境探测、基准比较与 Markdown 报告都使用标准库。以下依赖支持 PDF 工具和 Word 报告。
 
 ```bash
 python -m pip install -r requirements.txt

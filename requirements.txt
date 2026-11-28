@@ -1,5 +1,6 @@
-# Optional dependencies for the local PDF library helper.
+# Optional dependencies for PDF navigation and Word report export.
 # Environment probing and benchmark comparison use only the Python standard library.
 pypdf>=5,<7
 pypdfium2>=4,<6
 Pillow>=10,<13
+python-docx>=1.1,<2
